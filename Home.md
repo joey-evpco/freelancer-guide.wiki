@@ -1,1 +1,1 @@
-Welcome to the freelancer-guide wiki!
+We are transferring the freelancers guide to this wiki. Please use the sidebar to navigate the various pages within this wiki. More to come. Thanks!
