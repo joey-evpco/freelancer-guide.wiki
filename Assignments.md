@@ -6,7 +6,7 @@ You'll receive an invitation to Basecamp, an online project management platform.
 
 ## Toggl
 
-You will also receive an invitation to Toggle, a time tracking tool. The time you spend on each assignment should be tracked in Toggl. In order to track an assignment, follow these steps:
+You will also receive an invitation to Toggl, a time tracking tool. The time you spend on each assignment should be tracked in Toggl. In order to track an assignment, follow these steps:
 
 ### Step 1
 
