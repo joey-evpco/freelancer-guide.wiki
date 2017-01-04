@@ -1,7 +1,15 @@
 ## Basecamp
 
-You'll receive an invitation to Basecamp, an online project management platform. Each of your assignments will be assigned to you via Basecamp. To view all of your current assignments, you can visit the "Me" section in basecamp (as seen in the screen shot below)
+You'll receive an invitation to Basecamp, an online project management platform. Each of your assignments will be assigned to you via Basecamp. To view all of your current assignments, you can visit the "Me" section in basecamp (as seen in the screen shot below).
 
+To fulfill your part of the production flow for each assignment, please follow the following steps:
+
+1. **Set your deadline**, in order to acknowledge receipt of the assignment and indicate when the assignment can be expected.
+2. **Re-assign the todo** back to Joey Azoulai when your assignment is complete.
+3. **Add a comment** in the todo discussion confirming that the assignment is complete.
+
+
+ 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/basecamp-me.png)
 
 ## Toggl
