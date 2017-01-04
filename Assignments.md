@@ -5,7 +5,7 @@ You'll receive an invitation to Basecamp, an online project management platform.
 To fulfill your part of the production flow for each assignment, please follow the following steps:
 
 1. **Set your deadline**, in order to acknowledge receipt of the assignment and indicate when the assignment can be expected.
-2. **Re-assign the todo** back to Joey Azoulai when your assignment is complete.
+2. **Re-assign the todo** back to Joey Azoulai when your assignment is complete. (Please don't mark the todo as complete)
 3. **Add a comment** in the todo discussion confirming that the assignment is complete.
 
 
