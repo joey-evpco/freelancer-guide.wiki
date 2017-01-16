@@ -13,7 +13,13 @@ For more information on using Getty Images, see this [1-sheet](https://gi.visme.
 
 We can only use images that have the download button showing on the detail page below (see screenshot).
 
+## Can Use
+
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/Unlicensed%20Images%20on%20Getty.png)
+
+## Can't Use
+
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/unlicensed%20images%20on%20getty%202.png)
 
 ## Choosing Images
 
