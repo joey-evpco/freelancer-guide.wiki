@@ -15,7 +15,7 @@ We can only use images that have the download button showing on the detail page 
 
 ## Can Use
 
-![](https://github.com/joey-evpco/freelancer-guide/blob/master/photo-can%20use.tiff)
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/photo-can%20use.jpg)
 
 ## Can't Use
 
