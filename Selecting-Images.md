@@ -9,11 +9,11 @@ We use [Getty Images](http://www.gettyimages.com/) to license imagery for our co
 
 For more information on using Getty Images, see this [1-sheet](https://gi.visme.co/projects/q6rnxv89-gi-product-pa-quickstart-userguide) and/or this [screencast](http://www.screencast.com/t/2KuCWnHm%20).
 
-** Important Note **
+**Important Note**
 
 We can only use images that have the download button showing on the detail page below (see screenshot).
 
- 
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/Unlicensed%20Images%20on%20Getty.png)
 
 ## Choosing Images
 
