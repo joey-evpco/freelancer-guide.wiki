@@ -81,6 +81,11 @@ After you've loaded the content, please paste the "preview link" to the metadata
 
 Of course, if anyone has a question along the way, please send me a comment. Otherwise: (I am trying to reduce the amount of messages I have to read in order to see where we stand.)
 
+#Toggle
+
+## Everyone
+* The metadata table will have a basecamp todo that is assigned to me and should be used for time tracking a particular assignment.
+
 
 
 
