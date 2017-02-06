@@ -1,4 +1,4 @@
-#For All Editorial and Production Staff
+#Workflow for all Editorial and Production Staff working on S360 Content
 
 Hello!
 
