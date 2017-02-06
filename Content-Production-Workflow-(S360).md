@@ -50,6 +50,8 @@ When your task is complete, please take the following steps to pass your assignm
 5. Quality Control
 6. Editor
 
+### Thank you!
+
 
 
 
