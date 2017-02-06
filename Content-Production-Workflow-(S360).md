@@ -1,4 +1,4 @@
-#For all Writers, Proofreaders, Photo Editors, Loaders, Email Managers, Quality Controllers and Editors.
+#For All Editorial and Production Staff
 
 Hello!
 
