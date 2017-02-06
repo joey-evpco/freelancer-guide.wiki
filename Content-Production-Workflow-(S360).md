@@ -1,4 +1,4 @@
-#Workflow for all Editorial and Production Staff working on S360 Content
+#Dear Editorial and Production Staff, Please read this updated workflow for all S360 content.
 
 Hello!
 
