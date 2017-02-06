@@ -1,25 +1,26 @@
-#Dear Editorial and Production Staff, Please read this updated workflow for all S360 content.
+#Dear Editorial and Production Staff,
+##Please read this updated workflow for all S360 content.
 
 Hello!
 
-We are refining the workflow for S360 content development in order to reduce administrative overhead and maintain consistency.
+We are refining the workflow for S360 content development in order to reduce administrative overhead and maintain consistency across our content production line.
 
 For all S360 assignments going forward, please follow the steps below. (Steps 1, 2, 3 are for writers only, but it may be a good idea to understand the whole process regardless of your role).
 
-#Step 1: Review Assignments on the Topic Sheet (Writers)
+#Step 1: Review assignments on the topic sheet (Writers).
 
 1. When you have a new S360 assignment, you'll get a message on basecamp.
 2. Attached to the basecamp message will be a topic sheet [(like this one)](https://docs.google.com/spreadsheets/d/13rUlEcB8akn098AVT7OcinuGL0Hu_BZGVwzFAC35NNg).
 3. The "production status" column will be set to "Writer" for each item assigned to you on the topic sheet.
 
-#Step 2: Create To Dos on Basecamp (Writer)
+#Step 2: Create to dos on Basecamp (Writers).
 
 1. Create a basecamp todo for each item assigned to you on the topic sheet.
 2. Assign each todo to yourself.
 3. Assign a target deadline for each todo.
 3. A single todo can cover all the items for a particular topic (email, article, etc that share the same working title and/or reference ID)
 
-#Step 3: Create Manuscript via Google Doc (Writers)
+#Step 3: Create content manuscript via Google Docs (Writers).
 
 1. Duplicate this [blank document template](https://docs.google.com/document/d/1AGphKHa0bG-bw5pND9ZpfWtiCYlRaI8J-URH4CYziyc/edit#heading=h.r41y08v984fb).
 2. Use the working title for the topic sheet to name the document.
@@ -27,12 +28,12 @@ For all S360 assignments going forward, please follow the steps below. (Steps 1,
 4. This is what the [final document](https://docs.google.com/document/d/1AGphKHa0bG-bw5pND9ZpfWtiCYlRaI8J-URH4CYziyc/edit#heading=h.r41y08v984fb) should look like.
 4. Please keep all content items related to a single topic in the same document, just like it is in the example above. Also, please mind the formatting and page breaks in the same document so that the table of content works as expected.
 
-#Step 5: Fill Out the Metadata Table
+#Step 5: Fill out the metadata table (Everyone).
 
 1. Fill your name next to your role and the date of your submission.
 2. Fill out each cell of the metadata table that you role is responsible for. Some of this information will be provided in the topic sheet or the initial basecamp message while others will be determined by you.
 
-#Step 6: Update the Topic Sheet
+#Step 6: Update the topic sheet (Everyone).
 
 When your task is complete, please take the following steps to pass your assignment off to the next person on the production line.
 
@@ -43,7 +44,7 @@ When your task is complete, please take the following steps to pass your assignm
 5. (Email Manager) Add the email preview link in the "Link to Content in Program" column. 
 6. Change the topic sheet's "Assignment Status" to whichever role follows yours on the production line:
 
-##Follow this Production Line
+##Please follow this production line:
 
 1. Writer
 2. Proofreader
