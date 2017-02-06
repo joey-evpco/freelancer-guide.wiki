@@ -11,14 +11,16 @@ For all S360 assignments going forward, please follow the steps below. (Steps 1,
 
 
 
-#Step 1: Review assignments on the topic sheet (Writers).
+#STEP 1
+##Review assignments on the topic sheet (Writers).
 
 1. When you have a new S360 assignment, you'll get a message on basecamp.
 2. Attached to the basecamp message will be a topic sheet [(like this one)](https://docs.google.com/spreadsheets/d/1AAtJnazF9u_tf4XLv_F6ctT3V2WIxosPMxt06it47xA/edit).
 3. The "production status" column will be set to "Writer" for each item assigned to you on the topic sheet.
 4. For quick reference, all of the current topic sheets are collected in the [S360 Topic Sheets](https://docs.google.com/spreadsheets/d/1mXKuyouWFdCGFtzZvwh2xtAPJdJKaedLDn4xD3cHDqw/edit#gid=0) Spreadsheet.
 
-#Step 2: Create to dos on Basecamp (Writers).
+#STEP 2
+##Create to dos on Basecamp (Writers).
 
 1. Create a basecamp todo for each item assigned to you on the topic sheet.
 2. Assign each todo to yourself.
@@ -26,7 +28,8 @@ For all S360 assignments going forward, please follow the steps below. (Steps 1,
 4. For each item, link to the corresponding basecamp todo in the "EL Internal Discussion" column of topic sheet.
 5. A single todo can cover all the items for a particular topic (email, article, etc that share the same working title and/or reference ID).
 
-#Step 3: Create doc via Google Docs (Writers).
+#STEP 3
+##Create doc via Google Docs (Writers).
 
 1. Duplicate this [blank document template](https://docs.google.com/document/d/1AGphKHa0bG-bw5pND9ZpfWtiCYlRaI8J-URH4CYziyc/edit#heading=h.r41y08v984fb).
 2. Use the working title noted on the topic sheet to name the document.
@@ -34,12 +37,14 @@ For all S360 assignments going forward, please follow the steps below. (Steps 1,
 4. This is what the [final document](https://docs.google.com/document/d/1AGphKHa0bG-bw5pND9ZpfWtiCYlRaI8J-URH4CYziyc/edit#heading=h.r41y08v984fb) should look like.
 4. Please keep all content items related to a single topic in the same document, just like it is in the example above. Also, please mind the formatting and page breaks in the same document so that the table of content works as expected.
 
-#Step 5: Fill out the metadata table (Everyone).
+#STEP 4
+##Fill out the metadata table (Everyone).
 
 1. Fill your name next to your role and the date of your submission.
 2. Fill out each cell of the metadata table that you role is responsible for. Some of this information will be provided in the topic sheet or the initial basecamp message while others will be determined by you.
 
-#Step 6: Update the topic sheet (Everyone).
+#STEP 5
+##Update the topic sheet (Everyone).
 
 When your task is complete, please take the following steps to pass your assignment off to the next person on the production line.
 
