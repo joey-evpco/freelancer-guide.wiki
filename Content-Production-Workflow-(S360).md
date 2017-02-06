@@ -23,7 +23,7 @@ For all S360 assignments going forward, please follow the steps below. (Steps 1,
 1. Create a basecamp todo for each topic assigned to you on the topic sheet.
 2. Assign each todo to yourself.
 3. Assign a target deadline for each todo.
-4. For each item, link to the corresponding basecamp todo in the "EL Internal Discussion" column of topic sheet.
+4. Paste each todo link into the topic sheet in the "EL Internal Discussion" column.
 5. A single todo can cover all the items for a particular topic (email, article, etc that share the same working title and/or reference ID).
 
 #STEP 3
