@@ -5,7 +5,11 @@ Hello!
 
 We are refining the workflow for S360 content development in order to reduce administrative overhead and maintain consistency across our content production line.
 
+This workflow is essentially the same as the current iteration, with some small but important additional steps.
+
 For all S360 assignments going forward, please follow the steps below. (Steps 1, 2, 3 are for writers only, but it may be a good idea to understand the whole process regardless of your role).
+
+
 
 #Step 1: Review assignments on the topic sheet (Writers).
 
