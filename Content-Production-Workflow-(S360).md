@@ -20,7 +20,7 @@ For all S360 assignments going forward, please follow the steps below. (Steps 1,
 #STEP 2
 ##Create to dos on Basecamp (Writers).
 
-1. Create a basecamp todo for each item assigned to you on the topic sheet.
+1. Create a basecamp todo for each topic assigned to you on the topic sheet.
 2. Assign each todo to yourself.
 3. Assign a target deadline for each todo.
 4. For each item, link to the corresponding basecamp todo in the "EL Internal Discussion" column of topic sheet.
