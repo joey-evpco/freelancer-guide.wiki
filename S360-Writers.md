@@ -1,3 +1,9 @@
+Hello!
+
+We are refining the workflow for S360 content development in order to reduce administrative overhead and maintain consistency.
+
+For all S360 assignments going forward, please follow the steps below. (Steps 1 through 3 are just for writers while 4 and 5 apply to everyone.)
+
 #Step 1: Topic Sheet
 
 1. You'll get a message on basecamp letting you know that you have some new assignments for a particular S360 client.
@@ -29,11 +35,13 @@ Assign each todo to yourself.
 When your task is complete, please take the following steps to pass your assignment off to the next person on the production line.
 
 1. Date your submission (next to your role/name on the metadata table)
-2. Assign the Basecamp todo to the proofreader assigned to the project.
-3. Add the google doc link to the "manuscript link" column. 
-4. Change the topic sheet's "Assignment Status" column to "Proofreader"
+2. Assign the Basecamp todo to the next person assigned to the project.
+3. (Writer's) Add the google doc link to the "manuscript link" column.
+4. (Content Loaders) Add the content preview link to the "Link to Content in Program" column.
+5. (Email Manager) Add the email preview link in the "Link to Content in Program" column. 
+6. Change the topic sheet's "Assignment Status" to whichever role follows yours on the production line:
 
-Production Line
+##Production Line
 
 1. Writer
 2. Proofreader
