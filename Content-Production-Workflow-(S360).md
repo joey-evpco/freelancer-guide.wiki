@@ -1,3 +1,5 @@
+#For all Writers, Proofreaders, Photo Editors, Loaders, Email Managers, Quality Controllers and Editors.
+
 Hello!
 
 We are refining the workflow for S360 content development in order to reduce administrative overhead and maintain consistency.
