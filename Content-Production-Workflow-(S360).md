@@ -1,8 +1,6 @@
 #Dear Editorial and Production Staff,
 ##Please read this updated workflow for all S360 content.
 
-Hello!
-
 We are refining the workflow for S360 content development in order to reduce administrative overhead and maintain consistency across our content production line.
 
 This workflow is essentially the same as the current iteration, with some small but important additional steps.
