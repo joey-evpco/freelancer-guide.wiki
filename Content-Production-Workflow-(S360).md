@@ -13,9 +13,9 @@ For all S360 assignments going forward, please follow the steps below. (Steps 1,
 
 #Step 1: Review assignments on the topic sheet (Writers).
 
-A. When you have a new S360 assignment, you'll get a message on basecamp.
-B. Attached to the basecamp message will be a topic sheet [(like this one)](https://docs.google.com/spreadsheets/d/13rUlEcB8akn098AVT7OcinuGL0Hu_BZGVwzFAC35NNg).
-C. The "production status" column will be set to "Writer" for each item assigned to you on the topic sheet.
+1. When you have a new S360 assignment, you'll get a message on basecamp.
+2. Attached to the basecamp message will be a topic sheet [(like this one)](https://docs.google.com/spreadsheets/d/13rUlEcB8akn098AVT7OcinuGL0Hu_BZGVwzFAC35NNg).
+3. The "production status" column will be set to "Writer" for each item assigned to you on the topic sheet.
 
 #Step 2: Create to dos on Basecamp (Writers).
 
