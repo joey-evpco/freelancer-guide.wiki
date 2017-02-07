@@ -56,10 +56,11 @@ When your task is complete, please take the following steps to pass your assignm
 
 1. Writer
 2. Proofreader
-3. Photo Editor
-4. Content Loader / Email Manager
-5. Quality Control
-6. Editor
+3. Client
+4. Photo Editor 
+5. Content Loader / Email Manager
+6. Quality Control
+7. Editor
 
 ### Thank you!
 -Joey
