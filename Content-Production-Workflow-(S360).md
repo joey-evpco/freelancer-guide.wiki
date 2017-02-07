@@ -29,28 +29,27 @@ For all S360 assignments going forward, please follow the steps below. (Steps 1,
 #STEP 3
 ##Create doc via Google Docs (Writers).
 
-1. Duplicate this [blank document template](https://docs.google.com/document/d/1AGphKHa0bG-bw5pND9ZpfWtiCYlRaI8J-URH4CYziyc/edit#heading=h.r41y08v984fb).
-2. Use the working title noted on the topic sheet to name the document.
+1. Duplicate this [blank document template](https://docs.google.com/document/d/1AyKgUEfBysCoG_n3xdmRBCmUqAh0ufQi-QCwsSc5ZfU).
+2. Use the working title noted noted on the topic sheet to name the document.
 3. Move the document to the appropriate [client folder] (https://drive.google.com/drive/folders/0Bzyijy3_WU6rb0dmUHN5LUJpMjA).
-4. This is what the [final document](https://docs.google.com/document/d/1AGphKHa0bG-bw5pND9ZpfWtiCYlRaI8J-URH4CYziyc/edit#heading=h.r41y08v984fb) should look like.
-4. Please keep all content items related to a single topic in the same document, just like it is in the example above. Also, please mind the formatting and page breaks in the same document so that the table of content works as expected.
+4. This is what the [final document](https://docs.google.com/document/d/1AyKgUEfBysCoG_n3xdmRBCmUqAh0ufQi-QCwsSc5ZfU) should look like.
+5. A single google document can cover all the items for a particular topic (email, article, etc.
 
 #STEP 4
 ##Fill out the metadata table (Everyone).
 
-1. Fill your name next to your role and the date of your submission.
-2. Fill out each cell of the metadata table that you role is responsible for. Some of this information will be provided in the topic sheet or the initial basecamp message while others will be determined by you.
+1. Fill out your name and the date each time you complete a task, 
+2. Fill out each cell of the metadata table that you role is responsible for.
 
 #STEP 5
 ##Update the topic sheet (Everyone).
 
 When your task is complete, please take the following steps to pass your assignment off to the next person on the production line.
 
-1. Date your submission (next to your role/name on the metadata table)
-2. Assign the Basecamp todo to the next person assigned to the project.
-3. (Writer's) Add the google doc link to the "manuscript link" column.
-4. (Content Loaders) Add the content preview link to the "Link to Content in Program" column.
-5. (Email Manager) Add the email preview link in the "Link to Content in Program" column. 
+1. Assign the Basecamp todo to the next person assigned to the project.
+2. (Writer's) Add the google doc link to the "Google Link" column.
+3. (Content Loaders) Add the content preview link to the "Program Link" column.
+4. (Email Manager) Add the email preview link in the "Program Link" column. 
 6. Change the topic sheet's "Assignment Status" to whichever role follows yours on the production line:
 
 ##Please follow this production line:
