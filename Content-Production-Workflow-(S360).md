@@ -47,7 +47,7 @@ For all S360 assignments going forward, please follow the steps below. (Steps 1,
 When your task is complete, please take the following steps to pass your assignment off to the next person on the production line.
 
 1. Assign the Basecamp todo to the next person assigned to the project.
-2. (Writer's) Add the google doc link to the "Google Link" column.
+2. *(Writers)* Add the google doc link to the "Google Link" column.
 3. (Content Loaders) Add the content preview link to the "Program Link" column.
 4. (Email Manager) Add the email preview link in the "Program Link" column. 
 6. Change the topic sheet's "Assignment Status" to whichever role follows yours on the production line:
