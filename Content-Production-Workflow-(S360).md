@@ -60,7 +60,7 @@ When your task is complete, please take the following steps to pass your assignm
 4. Photo Editor 
 5. Content Loader / Email Manager
 6. Quality Control
-7. Editor
+7. Client
 
 ### Thank you!
 -Joey
