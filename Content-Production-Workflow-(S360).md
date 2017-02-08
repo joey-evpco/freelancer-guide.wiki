@@ -54,13 +54,13 @@ When your task is complete, please take the following steps to pass your assignm
 
 ##Please follow this production line:
 
-1. Writer
-2. Proofreader
-3. Managing Editor
-4. Photo Editor 
-5. Content Loader / Email Manager
-6. Quality Control
-7. Account Manager
+1. Writer (TBD)
+2. Proofreader (Corodon)
+3. Managing Editor (Joey)
+4. Photo Editor (Cristin) 
+5. Content Loader / Email Manager (Karen)
+6. Quality Control (Rob)
+7. Account Manager (TBD)
 
 ### Thank you!
 -Joey
