@@ -13,8 +13,8 @@ eg: NEIT: TechLife_Topics_ComeJoinUsAtNEIT_540x232px.jpg
 
 # Accessibility Guidelines#
 
-*http://webaim.org/resources/contrastchecker/
-*https://mcdpartners.com/lab/meeting-wcag-color-contrast-guideline/
-*https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html
+* http://webaim.org/resources/contrastchecker/
+* https://mcdpartners.com/lab/meeting-wcag-color-contrast-guideline/
+* https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html
 
 
