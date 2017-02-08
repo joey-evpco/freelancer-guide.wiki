@@ -49,8 +49,7 @@ When your task is complete, please take the following steps to pass your assignm
 1. Assign the Basecamp todo to the next person assigned to the project.
 2. **(Writers)** Add the google doc link to the "Google Link" column.
 3. **(Content Loaders)** Add the content preview link to the "Program Link" column and the Reference ID (3-digit number from the program).
-4. **(Email Manager)** Add the email preview link in the "Program Link" column and the Reference ID (3-digit number from the program). 
-6. Change the topic sheet's "Assignment Status" to whichever role follows yours on the production line:
+4. **(Email Manager)** Add the email preview link in the "Program Link" column and the Reference ID (3-digit number from the program).
 
 ##Please follow this production line:
 
