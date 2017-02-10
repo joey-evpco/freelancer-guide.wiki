@@ -55,11 +55,9 @@ When your task is complete, please take the following steps to pass your assignm
 
 1. Writer (TBD)
 2. Proofreader (Corodon)
-3. Managing Editor (Joey)
 4. Photo Editor (Cristin) 
 5. Content Loader / Email Manager (Karen)
 6. Quality Control (Rob)
-7. Account Manager (TBD)
 
 ### Thank you!
 -Joey
