@@ -1,3 +1,6 @@
+#article image specs
+minimum dimension: 1054 width x 400 height
+
 #Email Image Specs#
 
 The images must be:
