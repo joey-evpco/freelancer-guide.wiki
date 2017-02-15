@@ -57,7 +57,7 @@ When your task is complete, please take the following steps to pass your assignm
 2. Proofreader (Corodon)
 3. Photo Editor (Cristin)
 4. Editor (Joey) 
-5. Content Loader (Karen) / Email Manager (Anca)
+5. Content Loader (Karen) / Email Manager (Anca)/ Design (John)
 6. Quality Control (Rob)
 
 ### Thank you!
