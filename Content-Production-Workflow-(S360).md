@@ -20,26 +20,28 @@ For all S360 assignments going forward, please follow the steps below. (Steps 1,
 #STEP 2
 ##Create to dos on Basecamp (Writers).
 
-1. Create a basecamp todo for each topic assigned to you on the topic sheet.
+1. Create a basecamp todo for each item assigned to you on the topic sheet. The todo should go in the "content" todolist of each respective basecamp project.  Naming convention is:
+
+> [Content Type]: Working Title
+
 2. Assign each todo to yourself.
 3. Assign a target deadline for each todo.
 4. Paste each todo link into the topic sheet in the "EL Internal Discussion" column.
-5. A single todo can cover all the items for a particular topic (email, article, etc that share the same working title and/or reference ID).
 
 #STEP 3
 ##Create doc via Google Docs (Writers).
 
 1. Duplicate this [blank document template](https://docs.google.com/document/d/1AyKgUEfBysCoG_n3xdmRBCmUqAh0ufQi-QCwsSc5ZfU).
-2. Use the working title noted noted on the topic sheet to name the document.
+2. OR use the google doc already provided in the sheet and add the metadata table.
+3. Use the same naming convention for the document as the basecamp todo.
 3. Move the document to the appropriate [client folder] (https://drive.google.com/drive/folders/0Bzyijy3_WU6rb0dmUHN5LUJpMjA).
 4. This is what the [final document](https://docs.google.com/document/d/1AyKgUEfBysCoG_n3xdmRBCmUqAh0ufQi-QCwsSc5ZfU) should look like.
-5. A single google document can cover all the items for a particular topic (email, article, etc.
+5. **A single google document should cover all the items for a particular topic (email, article, etc.**
 
 #STEP 4
-##Fill out the metadata table (Everyone).
+##Fill out the metadata table (Writer).
 
-1. Fill out your name and the date each time you complete a task, 
-2. Fill out each cell of the metadata table that you role is responsible for.
+2. Fill out each cell of the metadata table that is available on the content sheet.
 
 #STEP 5
 ##Update the topic sheet (Everyone).
