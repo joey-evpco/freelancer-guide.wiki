@@ -1,3 +1,40 @@
+# Writers
+
+### About Basecamp projects
+
+- Each S360 client has a project on [basecamp](https://basecamp.com/1982191/). Each project has it's own set of todolists.
+
+### Your Assignments on Basecamp
+
+- Each project has a todo list called "Assignments" with a todo for each person who will be working on the project. The "Writing" todo will be the place for general discussions about your assignments for a particular S360 client. This todo will be assigned to you and stay assigned to you for as long as you are working on this client.
+
+### Workflow for Assignments
+
+1. Add each content item you will be working on to the client's content sheet. Client sheets can be found [here](https://docs.google.com/spreadsheets/d/1mXKuyouWFdCGFtzZvwh2xtAPJdJKaedLDn4xD3cHDqw). 
+
+2. In the client's content sheet, fill in the metadata for each content item
+
+- Working Title
+- Content Type (Article, Video, Email)
+- link to the Basecamp Todo
+- Program (S360 = student content, P360 = parent content)
+- Select all applicable roles (Search, Recruit, Yield, Success -- and/or parent roles if applicable).
+- Choose 2 to 4 categories (labeled as CAT/DDE 1,2,3...)
+
+3. Generate google docs using Autocrat
+
+- 
+
+(Working Title, link to the Basecamp Todo, ) 
+Create a todo for each content item that you will be creating. (So if a topic has an email and an article, please create a todo for each).
+
+2. Cut and paste the url for each todo
+
+
+
+
+
+
 #Dear Editorial and Production Staff,
 ##Please read this updated workflow for all S360 content.
 
