@@ -8,11 +8,13 @@ To create new content, click Content > New Article
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/S360%20create%20article.png)
 
-Create or edit the metadata for the content:
+Fill in the metadata to create a placeholder for the article.
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/back-end%20article.png)
 
-The following metadata should be included with each article & Video:
+## Create Metadata
+
+The following metadata should be included with each Article & Video:
 
 ### Content Type
 
