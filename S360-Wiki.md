@@ -4,7 +4,7 @@ The goals of the S360 wiki is to document everything you need to know to work on
 
 # Basecamp
 
-- Each client has their own project on Basecamp.
+- Each client has their own project on [Basecamp](https://basecamp.com/1982191/).
 - Each basecamp project has a todo list named "Assignments"
 - The "Assignments" todo list has a set of todos that indicate who is responsible for each assignment.
 - Your assignment todo will also be used for all general discussions and requests about that particular client.
