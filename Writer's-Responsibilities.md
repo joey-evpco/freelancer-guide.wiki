@@ -23,7 +23,7 @@
 ### 4. Re-assign Todo
 
 - If image changes are needed, assign to Photo Editor
-- If only copy was changes, assign to Proofreader.
+- If not, assign to Proofreader.
 
 ### 5. Make Edits
 
