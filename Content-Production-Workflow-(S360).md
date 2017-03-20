@@ -104,13 +104,15 @@ Below are the only merge fields that can be used for emails. **Writers**, please
 
 Please only provide one of each, instead of providing multiple versions of each.
 
-# Image Editing
+# Images
 
-### article image specs
+### Image Specs
+
+#### article image specs
 
 - minimum dimension: 1054 width x 400 height
 
-#Email Image Specs#
+#### Email Image Specs
 
 - 540x232px x 80%
 - not bigger than 100kb.
