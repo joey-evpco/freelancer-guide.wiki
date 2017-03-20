@@ -24,7 +24,7 @@ Below is the general order that todos should be handed off and the responsibilit
 
 See details on how to:
 
-- [Create an article]()
+- [Create an article](https://github.com/joey-evpco/freelancer-guide/wiki/Create-New-Content-Item)
 
 - [Create an email]()
 
