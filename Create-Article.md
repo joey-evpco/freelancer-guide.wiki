@@ -1,8 +1,8 @@
-1. ## Sign into the program.
+## 1. Sign into the program.
 
 - Contact Joey for your admin credentials if you don't already have them.
 
-2. ## Create a new content item
+## 2. Create a new content item
 
 To create new content, click Content > New Article
 
@@ -12,7 +12,7 @@ Fill in the metadata to create a placeholder for the article.
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/back-end%20article.png)
 
-3. ## Create Metadata
+## 3. Create Metadata
 
 The following metadata should be included with each Article & Video:
 
