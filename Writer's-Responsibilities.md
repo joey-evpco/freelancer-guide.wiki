@@ -8,7 +8,7 @@
 
 >- [Create an article](https://github.com/joey-evpco/freelancer-guide/wiki/Create-New-Content-Item)
 
->- [Create an email]()
+>- [Create an email](https://github.com/joey-evpco/freelancer-guide/wiki/Creating-Emails)
 
 - When the content is ready for submission, assign the todo to the Proofreader
 - If needed, the Program Manager will reassign the todo to you for edits and provide client feedback. Please make the edits directly in the program instead of the Google Doc, as the content has already been loaded (instructions on  how to do this below).
