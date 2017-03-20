@@ -22,7 +22,7 @@ Below is the general order that todos should be handed off and the responsibilit
 2. [Proofreader](https://github.com/joey-evpco/freelancer-guide/wiki/Proofreader)
 3. [Photo Editor](https://github.com/joey-evpco/freelancer-guide/wiki/Photo-Editor)
 4. [Content Loader](https://github.com/joey-evpco/freelancer-guide/wiki/Content-Loader)
-5. [Quality Control]() / [Email Manager]() (Anca)
+5. [Quality Control](https://github.com/joey-evpco/freelancer-guide/wiki/Quality-Control) / [Email Manager]() (Anca)
 6. [Editor]() (Joey)
 7. [Program Manager]()
 
@@ -35,10 +35,7 @@ Below is the general order that todos should be handed off and the responsibilit
 
 
 
-## 6. Editor (Joey)
 
-- Joey will review the QC-approved content 
-- Joey will indicate final approval by assigning todo to the Program Manager
 
 ## 7. Program Manager
 
