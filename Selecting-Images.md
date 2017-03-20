@@ -33,21 +33,6 @@ We can only use images that have the download button showing on the detail page 
 * Try for an equal number of male/female subjects on every page.
 * When selecting photos, please try to represent diversity on every page in terms of ethnicity, race, and other visual cues of identity.
  
-
-### Required Topic Page
-
-Choose a “hero image” that will represent the entire required topic, as well as a main photo for each content item. The final result will appear on the page like so:
-
-![](https://github.com/joey-evpco/freelancer-guide/blob/master/required-topic-page.png)
-
-Notes:
-
-* When choosing the main image for each component, it’s important that all the main images work well together.
-
-### Articles
-
-In addition to the "main image," articles need 2 to 4 supporting photos that will be placed throughout the body of the article.
-
 Notes:
 
 * No images at the very bottom of the article (this defeats the purpose of using the images to break up the text)
