@@ -1,9 +1,29 @@
-# Basecamp
+# S360 Basecamp Projects
 
-1. Each content item get it's own basecamp todo (articles and email no longer share todos)
-2. Assignments will be made on the "assignments" todolist on basecamp
+- Each client has a corresponding Basecamp project.
+- Each basecamp project has a todo list named, "Assignments"
+- The assignments todo list contains a todo for each assignment
+- Each job is assigned to the person responsible for that assignment, whether they are currently working on something for that client or not.)
+- Each assignment todo will also be used for all general discussions and requests.
 
 ![Assignment Todo](https://github.com/joey-evpco/freelancer-guide/blob/master/BC%20assignment%20todo.png)
+
+
+
+# Production Line
+
+1. Writer
+
+Mark or Joey will send a message on basecamp
+
+2. Proofreader
+3. Photo Editor
+4. Content Loader (content), Email Manager (emails)
+5. Quality Control
+6. Editor
+7. Program Manager
+
+
 
 # Production Line
 
@@ -16,6 +36,14 @@ Check the *Assignment* todo list to see who's assigned to each role below:
 5. Quality Control
 6. Joey Azoulai
 7. Program Manager
+
+
+# Basecamp
+
+You
+
+1. Each content item get it's own basecamp todo (articles and email no longer share todos)
+2. Assignments will be made on the "assignments" todolist on basecamp
 
 # Time Tracking
 
