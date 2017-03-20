@@ -1,12 +1,16 @@
-## 3. Photo Editor
+### 1. Edit photos
 
-- Edit photos as indicated in the Google Doc and post on Basecamp.
+- Crop photos according to images specs below
 
-- Assign the todo to the Content Loader (articles, videos, and other content) or to the Email Manager (emails).
+- Overlay caption text on images
 
-- Emails and Articles no longer share a basecamp todo, so you'll be assigned the email and article in separate todos.
+### 2. Post Images to Basecamp
 
-- If you are doing the image selection, please see [image selection guidelines here](). 
+### 3. Reassign Todo
+
+- For content (articles, video..), assign the todo to the Content Loader.
+
+- For emails, assign to Email Manager.
 
 ### Image Specs
 
@@ -22,6 +26,10 @@
 
 >-eg: Drew: Drewniverse_Topics_MealsThatHelpYou_540x232px.jpg
 >-eg: NEIT: TechLife_Topics_ComeJoinUsAtNEIT_540x232px.jpg
+
+### Image Selection 
+
+- If you are doing the image selection, please see [image selection guidelines here](https://github.com/joey-evpco/freelancer-guide/wiki/Selecting-Images). 
 
 ### Accessibility Guidelines
 
