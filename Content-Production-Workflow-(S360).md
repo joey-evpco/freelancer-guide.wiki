@@ -16,9 +16,9 @@
 
 Below is the general order that todos should be handed off and the responsibilities of each assignment.
 
-Click on your assignment for details on on your assignment
+**Click on your assignment** for details on on your assignment
 
-1. [Writer]()
+1. [Writer](https://github.com/joey-evpco/freelancer-guide/wiki/Writer's-Responsibilities)
 2. [Proofreader]()
 3. [Photo Editor]()
 4. [Content Loader]()
