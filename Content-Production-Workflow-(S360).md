@@ -121,9 +121,35 @@ Please only provide one of each, instead of providing multiple versions of each.
 
 >eg: Drew: Drewniverse_Topics_MealsThatHelpYou_540x232px.jpg eg: NEIT: >TechLife_Topics_ComeJoinUsAtNEIT_540x232px.jpg
 
-![](https://github.com/joey-evpco/freelancer-guide/blob/master/S360%20edit%20mode%20on.png)
-![](https://github.com/joey-evpco/freelancer-guide/blob/master/back-end%20article.png)
+
+Sign into the program.
+
+## Create a new content item
+
+To create new content, click Content > New Article
+
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/S360%20create%20article.png)
+
+Create or edit the metadata for the content:
+
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/back-end%20article.png)
+
+Click the "Preview Article" button and paste the url from the resulting page into the basecamp todo
+
+## Edit and existing article
+
+You can view and edit an article, click the "edit mode" button.
+
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/S360%20edit%20mode%20on.png)
+
+Click on the preview link for the article and click edit mode:
+
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/s360%20edit%20article.png)
+
+
+
+
+
+
 
 
