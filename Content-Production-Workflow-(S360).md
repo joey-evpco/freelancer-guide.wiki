@@ -2,7 +2,7 @@
 
 ## The "Assignments" todo list
 
-- Each client has a corresponding Basecamp project.
+- Each client has their own project on Basecamp.
 - Each basecamp project has a todo list named, "Assignments"
 - The assignments todo list contains a todo for each assignment
 - Each job is assigned to the person responsible for that assignment.
