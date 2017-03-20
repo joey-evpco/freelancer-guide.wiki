@@ -33,6 +33,11 @@ The timer will start in your Timeneye dashboard. (https://track.timeneye.com/das
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/timeneye%20interface.png)
 
+# Emails
+
+- add info about merge tags
+- only subject line and preheader
+
 
 
 
