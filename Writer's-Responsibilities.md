@@ -13,7 +13,7 @@ Step 3: Create Program Item
 
 - Log into the client's program
 - Create content item. See how [here](https://github.com/joey-evpco/freelancer-guide/wiki/Create-New-Content-Item). 
-- Add the preview link to the Basecamp todo.
+- Add the preview link to the Basecamp todo. See how [here](https://github.com/joey-evpco/freelancer-guide/wiki/Preview-Article)
 
 >See details on how to:
 
