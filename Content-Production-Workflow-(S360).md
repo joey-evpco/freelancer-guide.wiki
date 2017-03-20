@@ -1,5 +1,7 @@
 # S360 Basecamp Projects
 
+## The "Assignments" todo list
+
 - Each client has a corresponding Basecamp project.
 - Each basecamp project has a todo list named, "Assignments"
 - The assignments todo list contains a todo for each assignment
