@@ -10,7 +10,7 @@
 
 ![Assignment Todo](https://github.com/joey-evpco/freelancer-guide/blob/master/BC%20assignment%20todo.png)
 
-# Production Line
+# Assignment Details
 
 Below is the general order that todos should be handed off and the responsibilities of each assignment.
 
