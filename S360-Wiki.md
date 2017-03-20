@@ -19,7 +19,7 @@ Below is the general order that todos should be handed off and the responsibilit
 **Click on your assignment** for details on on your assignment
 
 1. [Writer](https://github.com/joey-evpco/freelancer-guide/wiki/Writer's-Responsibilities)
-2. [Proofreader]()
+2. [Proofreader](https://github.com/joey-evpco/freelancer-guide/wiki/Proofreader)
 3. [Photo Editor]()
 4. [Content Loader]()
 5. [Quality Control]() / [Email Manager]() (Anca)
