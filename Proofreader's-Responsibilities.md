@@ -1,3 +1,13 @@
-- If you are proofing content in a Google Doc, assign the todo to the Photo Editor if applicable. If not, assign to the Content Loader.
+### 1. Proofread and/or Copyedit
 
-- If you are proofing content directly in the program (because edits have been made to content that has already been loaded), assign the todo to the Quality Controller (once the content has been loaded, all subsequent edits will happen directly in the program as opposed to the Google Doc).
+- If the content has not been loaded yet, please proofread in the google doc.
+
+- If the content has already been loaded, please proofreader directly in the program. [See how here]()
+
+### 2. Reassign the Todo
+
+- If the content needs images, assign to Photo Editor.
+
+- If the content has not been loaded yet and doesn't need images, assign to Content Loader
+
+- If content has been loaded already, therefore you're proofing in the program assign to Quality Control.
