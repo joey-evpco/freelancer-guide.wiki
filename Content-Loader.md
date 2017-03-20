@@ -1,6 +1,6 @@
-## 4. Content Loader (content), Email Manager (emails)
+### 1. Load Content
 
-- Load content as indicated by the Google Doc.
+- Load the content in the article that the writer created in the system.
+- The writer will provide a preview link to the correct program item in the basecamp todo.
+- The writer should have also created the metadata for the article
 - If you're missing any tags, roles, etc, contact the Writer for clarification.
-- Cut and paste the preview link into the basecamp todo
-- If you're being asked to update an existing article, please assign to Rob instead. 
