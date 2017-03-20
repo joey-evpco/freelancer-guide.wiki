@@ -18,7 +18,7 @@
 
 - Log into the client's program
 - Create content item. [See how here](https://github.com/joey-evpco/freelancer-guide/wiki/Create-Article). 
-- Add the preview link to the Basecamp todo. See how [here](https://github.com/joey-evpco/freelancer-guide/wiki/Preview-Article)
+- Add the preview link to the Basecamp todo. [See how here](https://github.com/joey-evpco/freelancer-guide/wiki/Preview-Article)
 
 ### 4. Re-assign Todo
 
