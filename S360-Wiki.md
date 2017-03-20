@@ -19,7 +19,7 @@ Below is the general order that todos should be handed off and the responsibilit
 1. [Writer](https://github.com/joey-evpco/freelancer-guide/wiki/Writer's-Responsibilities)
 2. [Proofreader](https://github.com/joey-evpco/freelancer-guide/wiki/Proofreader)
 3. [Photo Editor](https://github.com/joey-evpco/freelancer-guide/wiki/Photo-Editor)
-4. [Content Loader](https://github.com/joey-evpco/freelancer-guide/wiki/Content-Loader) / [Email Manager]()(Anca)
+4. [Content Loader](https://github.com/joey-evpco/freelancer-guide/wiki/Content-Loader) / [Email Manager](https://github.com/joey-evpco/freelancer-guide/wiki/Email-Manager)(Anca)
 5. [Quality Control](https://github.com/joey-evpco/freelancer-guide/wiki/Quality-Control)
 6. [Editor](https://github.com/joey-evpco/freelancer-guide/wiki/Editor) (Joey)
 7. [Program Manager](https://github.com/joey-evpco/freelancer-guide/wiki/Program-Manager)
@@ -39,42 +39,6 @@ Click "Start Timer" in the resulting Timeneye pop-up:
 The timer will start in your Timeneye dashboard. (https://track.timeneye.com/dashboard)
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/timeneye%20interface.png)
-
-# Content
-
-
-
-# Images
-
-### Image Specs
-
-#### article image specs
-
-- minimum dimension: 1054 width x 400 height
-
-#### Email Image Specs
-
-- 540x232px x 80%
-- not bigger than 100kb.
-- The naming convention is:
-
->ProgramName_Topics_ArticleNameCapitalisedEachWordTogether_540x232px.jpg
-
->eg: Drew: Drewniverse_Topics_MealsThatHelpYou_540x232px.jpg eg: NEIT: >TechLife_Topics_ComeJoinUsAtNEIT_540x232px.jpg
-
-
-
-
-## Edit and existing article
-
-You can view and edit an article, click the "edit mode" button.
-
-![](https://github.com/joey-evpco/freelancer-guide/blob/master/S360%20edit%20mode%20on.png)
-
-Click on the preview link for the article and click edit mode:
-
-![](https://github.com/joey-evpco/freelancer-guide/blob/master/s360%20edit%20article.png)
-
 
 
 
