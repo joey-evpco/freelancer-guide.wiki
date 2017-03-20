@@ -30,11 +30,7 @@ Below is the general order that todos should be handed off and the responsibilit
 
 
 
-## 3. Photo Editor
-
-- Edit photos as indicated in the Google Doc and post on Basecamp.
-- Assign the todo to the Content Loader (articles, videos, and other content) or to the Email Manager (emails).
-- Emails and Articles no longer share a basecamp todo, so you'll be assigned the email photo and article photo in separate todos.  
+ 
 
 ## 4. Content Loader (content), Email Manager (emails)
 
