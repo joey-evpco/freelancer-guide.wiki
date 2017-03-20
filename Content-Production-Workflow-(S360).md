@@ -12,20 +12,29 @@
 
 ![Assignment Todo](https://github.com/joey-evpco/freelancer-guide/blob/master/BC%20assignment%20todo.png)
 
-
-
 # Production Line
-
-1. Writer
 
 Mark or Joey will send a message on basecamp
 
-2. Proofreader
+## 1. **Writer**
+
+- Create a basecamp todo for each content item (emails, articles, etc each get their own basecamp todo).
+- Create a google doc in the client's respective Google Drive folder (emails, articles, etc each get their own google doc).
+- Attach the Google Doc to the basecamp todo
+- When the content is ready for submission, assign the todo to the Proofreader
+
+
+2. Proofreader will assign to the photo editor, if no photos
 3. Photo Editor
 4. Content Loader (content), Email Manager (emails)
 5. Quality Control
 6. Editor
 7. Program Manager
+
+
+Mark or Joey will
+
+
 
 
 
