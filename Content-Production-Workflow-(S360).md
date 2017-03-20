@@ -31,7 +31,7 @@ Click "Start Timer" in the resulting Timeneye pop-up:
 
 The timer will start in your Timeneye dashboard. (https://track.timeneye.com/dashboard)
 
-![](https://github.com/joey-evpco/freelancer-guide/blob/master/time%20tracking%20in%20BC.png)
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/timeneye%20interface.png)
 
 
 
