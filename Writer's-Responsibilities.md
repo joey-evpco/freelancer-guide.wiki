@@ -11,7 +11,7 @@
 
 ### See details for various content types
  - [Emails](https://github.com/joey-evpco/freelancer-guide/wiki/Creating-Emails)
- - [Articles]()
+ - [Articles](https://github.com/joey-evpco/freelancer-guide/wiki/Articles)
 
 
 # Step 3: Create Program Item
