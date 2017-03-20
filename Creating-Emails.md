@@ -2,7 +2,7 @@ Please follow the guidelines below when creating Emails:
 
 ### Selecting Images
 
-- Select an image for the top of the email. See how [here](https://github.com/joey-evpco/freelancer-guide/wiki/Selecting-Images
+- Select an image for the top of the email. See how [here](https://github.com/joey-evpco/freelancer-guide/wiki/Selecting-Images)
 
 ### Subject Lines & Pre-headers
 
