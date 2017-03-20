@@ -19,10 +19,10 @@ Below is the general order that todos should be handed off and the responsibilit
 1. [Writer](https://github.com/joey-evpco/freelancer-guide/wiki/Writer's-Responsibilities)
 2. [Proofreader](https://github.com/joey-evpco/freelancer-guide/wiki/Proofreader)
 3. [Photo Editor](https://github.com/joey-evpco/freelancer-guide/wiki/Photo-Editor)
-4. [Content Loader](https://github.com/joey-evpco/freelancer-guide/wiki/Content-Loader)
-5. [Quality Control](https://github.com/joey-evpco/freelancer-guide/wiki/Quality-Control) / [Email Manager]() (Anca)
+4. [Content Loader](https://github.com/joey-evpco/freelancer-guide/wiki/Content-Loader) / [Email Manager]()(Anca)
+5. [Quality Control](https://github.com/joey-evpco/freelancer-guide/wiki/Quality-Control)
 6. [Editor](https://github.com/joey-evpco/freelancer-guide/wiki/Editor) (Joey)
-7. [Program Manager]()
+7. [Program Manager](https://github.com/joey-evpco/freelancer-guide/wiki/Program-Manager)
 
 # Time Tracking
 
