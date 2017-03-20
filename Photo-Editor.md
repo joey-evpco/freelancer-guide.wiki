@@ -12,7 +12,7 @@
 
 - For emails, assign to Email Manager.
 
-### Image Specs
+## Resources
 
 #### Article specs
 
@@ -27,11 +27,11 @@
 >-eg: Drew: Drewniverse_Topics_MealsThatHelpYou_540x232px.jpg
 >-eg: NEIT: TechLife_Topics_ComeJoinUsAtNEIT_540x232px.jpg
 
-### Image Selection 
+#### Image Selection 
 
 - If you are doing the image selection, please see [image selection guidelines here](https://github.com/joey-evpco/freelancer-guide/wiki/Selecting-Images). 
 
-### Accessibility Guidelines
+#### Accessibility Guidelines
 
 * http://webaim.org/resources/contrastchecker/
 * https://mcdpartners.com/lab/meeting-wcag-color-contrast-guideline/
