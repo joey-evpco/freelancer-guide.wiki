@@ -28,7 +28,7 @@
 ### 5. Make Edits
 
 - If needed, the Program Manager will reassign the todo to you for edits and provide client feedback
--  Please make the edits directly in the program instead of the Google Doc. [See how here](Create an article]https://github.com/joey-evpco/freelancer-guide/wiki/Create-New-Content-Item)
+-  Please make the edits directly in the program instead of the Google Doc. [See how here](https://github.com/joey-evpco/freelancer-guide/wiki/Edit-Article)
 - When edits have been made reassign back the todo to the proofreader.
 
 
