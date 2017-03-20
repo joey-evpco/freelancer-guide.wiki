@@ -82,6 +82,8 @@ The timer will start in your Timeneye dashboard. (https://track.timeneye.com/das
 
 ## Emails
 
+### Merge Fields
+
 Below are the only merge fields that can be used for emails. **Writers**, please refer to this list when you're choosing merge fields and **Proofreaders** please correct if a merge field is used that is not on the list below.
 
 [[SITE_NAME]]
@@ -98,9 +100,9 @@ Below are the only merge fields that can be used for emails. **Writers**, please
 
 [[LOGIN_TOKEN]]
 
-- add info about merge tags
-- only subject line and preheader
+### Subject Lines and Preheaders
 
+Please only provide one of each, instead of providing multiple versions of each.
 
 
 
