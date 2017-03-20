@@ -121,7 +121,9 @@ Please only provide one of each, instead of providing multiple versions of each.
 
 >eg: Drew: Drewniverse_Topics_MealsThatHelpYou_540x232px.jpg eg: NEIT: >TechLife_Topics_ComeJoinUsAtNEIT_540x232px.jpg
 
-
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/S360%20edit%20mode%20on.png)
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/back-end%20article.png)
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/S360%20create%20article.png)
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/s360%20edit%20article.png)
 
 
