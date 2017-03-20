@@ -14,27 +14,17 @@
 
 # Production Line
 
-Below is the general order that todos should be handed off and the responsibilities of each assignment:
+Below is the general order that todos should be handed off and the responsibilities of each assignment.
 
-## 1. **Writer**
+Click on your assignment for details on on your assignment
 
-- Create a basecamp todo for each content item (emails, articles, etc each get their own basecamp todo now) in the client's "Content" todo list.
-- Create a google doc in the client's respective Google Drive folder (emails, articles, etc each get their own google doc now) and attach the Google Doc to the basecamp todo.
-- Create a new entry in the actual client program:
-
-See details on how to:
-
-- [Create an article](https://github.com/joey-evpco/freelancer-guide/wiki/Create-New-Content-Item)
-
-- [Create an email]()
-
-- When the content is ready for submission, assign the todo to the Proofreader
-- If needed, the Program Manager will reassign the todo to you for edits and provide client feedback. Please make the edits directly in the program instead of the Google Doc, as the content has already been loaded (instructions on  how to do this below).
-- When edits have been made,reassign the todo to the proofreader.
-
-See details on how to:
-
-- [Edit content]()
+1. [Writer]()
+2. [Proofreader]()
+3. [Photo Editor]()
+4. [Content Loader]()
+5. [Quality Control]() / [Email Manager]() (Anca)
+6. [Editor]() (Joey)
+7. [Program Manager]()
 
 
 
