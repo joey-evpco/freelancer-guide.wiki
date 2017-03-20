@@ -1,3 +1,30 @@
+#Basecamp
+
+1. Each content item get it's own basecamp todo (articles and email no longer share todos)
+2. Assignments will be made on the "assignments" todolist on basecam
+# Production Line
+
+Assignmen
+
+1. Writer
+2. Proofreader
+3. Photo Editor
+4. Content Loader (Karen) / Email Manager (Anca) / Design (John)
+6. Quality Control (Rob)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Writers
 
 ### About Basecamp projects
@@ -92,12 +119,7 @@ When your task is complete, please take the following steps to pass your assignm
 
 ##Please follow this production line:
 
-1. Writer (TBD)
-2. Proofreader (Corodon)
-3. Photo Editor (Cristin)
-4. Editor (Joey) 
-5. Content Loader (Karen) / Email Manager (Anca) / Design (John)
-6. Quality Control (Rob)
+
 
 ### Thank you!
 -Joey
