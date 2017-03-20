@@ -1,4 +1,29 @@
-# Categories / DDE Tags
+The following metadata should be included with each article & Video:
+
+### Content Type
+
+Choose 1 from the list:
+
+- Article
+- Video
+
+### Programs
+
+Choose 1 from the list:
+
+- P360 (*note: from parent content*)
+- S360 (*note: for student content*)
+
+Access Roles
+
+- Search
+- Yield
+- Parent Yield
+- Recruit
+- Parent Recruit
+- Success
+
+### Categories / DDE Tags
 
 Please choose 2 to 4 tags from the list.
 
