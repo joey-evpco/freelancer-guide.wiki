@@ -11,10 +11,11 @@ Below is the general order that todos should be handed off and the responsibilit
 1. [Writer](https://github.com/joey-evpco/freelancer-guide/wiki/Writer's-Responsibilities)
 2. [Proofreader](https://github.com/joey-evpco/freelancer-guide/wiki/Proofreader)
 3. [Photo Editor](https://github.com/joey-evpco/freelancer-guide/wiki/Photo-Editor)
-4. [Content Loader](https://github.com/joey-evpco/freelancer-guide/wiki/Content-Loader) / [Email Manager](https://github.com/joey-evpco/freelancer-guide/wiki/Email-Manager)(Anca)
-5. [Quality Control](https://github.com/joey-evpco/freelancer-guide/wiki/Quality-Control)
+4. (articles, video, etc...)[Content Loader](https://github.com/joey-evpco/freelancer-guide/wiki/Content-Loader), OR...
+4. (emails) [Email Manager](https://github.com/joey-evpco/freelancer-guide/wiki/Email-Manager)(Anca)
+5. [Quality Control](https://github.com/joey-evpco/freelancer-guide/wiki/Quality-Control) (Rob)
 6. [Editor](https://github.com/joey-evpco/freelancer-guide/wiki/Editor) (Joey)
-7. [Program Manager](https://github.com/joey-evpco/freelancer-guide/wiki/Program-Manager)
+7. [Program Manager](https://github.com/joey-evpco/freelancer-guide/wiki/Program-Manager) (usually Mark)
 
 # Basecamp
 
@@ -29,9 +30,11 @@ Below is the general order that todos should be handed off and the responsibilit
 ![Assignment Todo](https://github.com/joey-evpco/freelancer-guide/blob/master/BC%20assignment%20todo.png)
 
 
-# Time Tracking
+### Time Tracking
 
-You will get an invite to a time tracking app called Timeneye. If you use Chrome, you can download this [addon](https://chrome.google.com/webstore/detail/timeneye-widget/bkahonfnnidbeekmmfklgfmodagnngfb?hl=en) and track time directly in basecamp.
+- Time tracking doesn't currently apply to full-time employees (those with names next to their roles above).
+
+- Freelancers will get an invite to a time tracking app called Timeneye. If you use Chrome, you can download this [addon](https://chrome.google.com/webstore/detail/timeneye-widget/bkahonfnnidbeekmmfklgfmodagnngfb?hl=en) and track time directly in basecamp.
 
 Click the Timeneye button:
 
