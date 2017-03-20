@@ -1,8 +1,19 @@
-## 1. **Writer**
+Step 1: Create a Basecamp Todo
 
-- Create a basecamp todo for each content item (emails, articles, etc each get their own basecamp todo now) in the client's "Content" todo list.
-- Create a google doc in the client's respective Google Drive folder (emails, articles, etc each get their own google doc now) and attach the Google Doc to the basecamp todo.
-- Create a new entry in the actual client program:
+- Going forward, emails, articles, etc each get their own basecamp todo
+- Todo should be created in each client's "Content" todo list.
+
+Step 2: Create a Google Doc
+
+- - Going forward, emails, articles, etc each get their own google doc.
+- The Google doc should be created in each clients "Content" folder on GDrive.
+- Attach the Google Doc to the basecamp todo.
+
+Step 3: Create Program Item
+
+- Log into the client's program
+- Create content item. See how [here](https://github.com/joey-evpco/freelancer-guide/wiki/Create-New-Content-Item). 
+- Add the preview link to the Basecamp todo.
 
 >See details on how to:
 
@@ -17,3 +28,6 @@
 See details on how to:
 
 - [Edit content]()
+[Create an article](https://github.com/joey-evpco/freelancer-guide/wiki/Create-New-Content-Item)
+
+>- [Create an email](https://github.com/joey-evpco/freelancer-guide/wiki/Creating-Emails)
