@@ -1,16 +1,13 @@
 # Basecamp
 
 1. Each content item get it's own basecamp todo (articles and email no longer share todos)
-2. Assignments will be made on the "assignments" todolist on basecam
-# Production Line
+2. Assignments will be made on the "assignments" todolist on basecamp
 
 ![Assignment Todo](https://github.com/joey-evpco/freelancer-guide/blob/master/BC%20assignment%20todo.png)
 
-# Production Line
+#Production Line
 
 Check the *Assignment* todo list to see who's assigned to each role below:
-
-## Content
 
 1. Writer
 2. Proofreader
@@ -20,7 +17,9 @@ Check the *Assignment* todo list to see who's assigned to each role below:
 6. Joey Azoulai
 7. Program Manager
 
+# Time Tracking
 
+You will get an invite to a time tracking app called Timeneye. If you use Chrome, you can download this [addon](https://chrome.google.com/webstore/detail/timeneye-widget/bkahonfnnidbeekmmfklgfmodagnngfb?hl=en) and track time directly in basecamp.
 
 
 
