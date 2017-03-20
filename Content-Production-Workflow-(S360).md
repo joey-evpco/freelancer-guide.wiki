@@ -4,10 +4,9 @@
 
 - Each client has their own project on Basecamp.
 - Each basecamp project has a todo list named, "Assignments"
-- The assignments todo list contains a todo for each assignment
-- Each job is assigned to the person responsible for that assignment.
-- Each assignment todo will also be used for all general discussions and requests.
-- Because we work on clients' programs on an on-going basis, please don't mark the assignment todo as complete or reassign your assignment todo to someone else. If you no longer want to be on an assignment, please let Joey know so he can reassign.
+- The "Assignments" todo list has a set of todos that indicate who is responsible for each assignment.
+- Your assignment todo will also be used for all general discussions and requests about that particular client.
+- Please don't mark your assignment todo as complete or reassign your assignment todo to someone else.
 
 **See screenshot of an example "Assignments" todo list below:**
 
