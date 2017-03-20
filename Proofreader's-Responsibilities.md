@@ -2,7 +2,7 @@
 
 - If the content has not been loaded yet, please proofread in the google doc.
 
-- If the content has already been loaded, please proofreader directly in the program. [See how here]()
+- If the content has already been loaded, please proofreader directly in the program. [See how here](https://github.com/joey-evpco/freelancer-guide/wiki/Edit-Article)
 
 ### 2. Reassign the Todo
 
