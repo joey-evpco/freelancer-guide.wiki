@@ -1,8 +1,8 @@
-## Sign into the program.
+1. ## Sign into the program.
 
 - Contact Joey for your admin credentials if you don't already have them.
 
-## Create a new content item
+2. ## Create a new content item
 
 To create new content, click Content > New Article
 
@@ -12,25 +12,25 @@ Fill in the metadata to create a placeholder for the article.
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/back-end%20article.png)
 
-## Create Metadata
+3. ## Create Metadata
 
 The following metadata should be included with each Article & Video:
 
-### Content Type
+#### Content Type
 
 Choose 1 from the list:
 
 - Article
 - Video
 
-### Programs
+#### Programs
 
 Choose 1 from the list:
 
 - P360 (*note: from parent content*)
 - S360 (*note: for student content*)
 
-### Access Roles
+#### Access Roles
 
 - Search
 - Yield
@@ -39,7 +39,7 @@ Choose 1 from the list:
 - Parent Recruit
 - Success
 
-### Categories / DDE Tags
+#### Categories / DDE Tags
 
 Please choose 2 to 4 tags from the list.
 
