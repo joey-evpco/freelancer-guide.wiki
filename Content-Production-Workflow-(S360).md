@@ -20,15 +20,24 @@ Below is the general order that todos should be handed off and the responsibilit
 
 - Create a basecamp todo for each content item (emails, articles, etc each get their own basecamp todo now) in the client's "Content" todo list.
 - Create a google doc in the client's respective Google Drive folder (emails, articles, etc each get their own google doc now) and attach the Google Doc to the basecamp todo.
-- When the content is ready for submission, assign the todo to the Proofreader
-- If needed, the Program Manager will reassign the todo to you for edits and provide client feedback. Please make the edits directly in the program instead of the Google Doc, as the content has already been loaded (instructions on  how to do this below).
-- When edits have been made,reassign the todo to the proofreader.
+- Create a new entry in the actual client program:
 
 See details on how to:
 
 - [Create an article]()
 
 - [Create an email]()
+
+- When the content is ready for submission, assign the todo to the Proofreader
+- If needed, the Program Manager will reassign the todo to you for edits and provide client feedback. Please make the edits directly in the program instead of the Google Doc, as the content has already been loaded (instructions on  how to do this below).
+- When edits have been made,reassign the todo to the proofreader.
+
+See details on how to:
+
+- [Edit content]()
+
+
+
 
 ## 2. Proofreader
 
@@ -128,19 +137,7 @@ Please only provide one of each, instead of providing multiple versions of each.
 >eg: Drew: Drewniverse_Topics_MealsThatHelpYou_540x232px.jpg eg: NEIT: >TechLife_Topics_ComeJoinUsAtNEIT_540x232px.jpg
 
 
-Sign into the program.
 
-## Create a new content item
-
-To create new content, click Content > New Article
-
-![](https://github.com/joey-evpco/freelancer-guide/blob/master/S360%20create%20article.png)
-
-Create or edit the metadata for the content:
-
-![](https://github.com/joey-evpco/freelancer-guide/blob/master/back-end%20article.png)
-
-Click the "Preview Article" button and paste the url from the resulting page into the basecamp todo
 
 ## Edit and existing article
 
