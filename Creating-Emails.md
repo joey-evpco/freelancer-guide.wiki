@@ -1,6 +1,4 @@
-## Emails
-
-### Merge Fields
+# Merge Fields
 
 Below are the only merge fields that can be used for emails. **Writers**, please refer to this list when you're choosing merge fields and **Proofreaders** please correct if a merge field is used that is not on the list below.
 
@@ -18,6 +16,6 @@ Below are the only merge fields that can be used for emails. **Writers**, please
 
 [[LOGIN_TOKEN]]
 
-### Subject Lines and Preheaders
+# Subject Lines & Pre-headers
 
 Please only provide one of each, instead of providing multiple versions of each.
