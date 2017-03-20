@@ -20,8 +20,10 @@ Mark or Joey will send a message on basecamp
 
 - Create a basecamp todo for each content item (emails, articles, etc each get their own basecamp todo).
 - Create a google doc in the client's respective Google Drive folder (emails, articles, etc each get their own google doc).
-- Attach the Google Doc to the basecamp todo
+- Attach the Google Doc to the basecamp todo.
 - When the content is ready for submission, assign the todo to the Proofreader
+- The Program Manager will provide client feedback and reassign the todo to you for edits.
+- When edits have been made you'll reassign the todo to the proofreader. 
 
 
 2. Proofreader will assign to the photo editor, if no photos
