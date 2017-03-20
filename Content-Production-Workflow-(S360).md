@@ -104,5 +104,21 @@ Below are the only merge fields that can be used for emails. **Writers**, please
 
 Please only provide one of each, instead of providing multiple versions of each.
 
+# Image Editing
+
+### article image specs
+
+- minimum dimension: 1054 width x 400 height
+
+#Email Image Specs#
+
+- 540x232px x 80%
+- not bigger than 100kb.
+- The naming convention is:
+
+>ProgramName_Topics_ArticleNameCapitalisedEachWordTogether_540x232px.jpg
+
+>eg: Drew: Drewniverse_Topics_MealsThatHelpYou_540x232px.jpg eg: NEIT: >TechLife_Topics_ComeJoinUsAtNEIT_540x232px.jpg
+
 
 
