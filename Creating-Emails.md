@@ -2,19 +2,19 @@
 
 Below are the only merge fields that can be used for emails. **Writers**, please refer to this list when you're choosing merge fields and **Proofreaders** please correct if a merge field is used that is not on the list below.
 
-[[SITE_NAME]]
+* [[SITE_NAME]]
 
-[[SITE_URL]]
+* [[SITE_URL]]
 
-[[COLLEGE_NAME]]
+* [[COLLEGE_NAME]]
 
-[[FIRST_NAME]]
+* [[FIRST_NAME]]
 
-[[LAST_NAME]]
+* [[LAST_NAME]]
 
-[[EMAIL_ADDRESS]]
+* [[EMAIL_ADDRESS]]
 
-[[LOGIN_TOKEN]]
+* [[LOGIN_TOKEN]]
 
 # Subject Lines & Pre-headers
 
