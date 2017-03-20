@@ -19,8 +19,7 @@ Below is the general order that todos should be handed off and the responsibilit
 ## 1. **Writer**
 
 - Create a basecamp todo for each content item (emails, articles, etc each get their own basecamp todo now) in the client's "Content" todo list.
-- Create a google doc in the client's respective Google Drive folder (emails, articles, etc each get their own google doc now).
-- Attach the Google Doc to the basecamp todo.
+- Create a google doc in the client's respective Google Drive folder (emails, articles, etc each get their own google doc now) and attach the Google Doc to the basecamp todo.
 - When the content is ready for submission, assign the todo to the Proofreader
 - If needed, the Program Manager will reassign the todo to you for edits and provide client feedback. Please make the edits directly in the program instead of the Google Doc, as the content has already been loaded (instructions on  how to do this below).
 - When edits have been made,reassign the todo to the proofreader. 
@@ -122,5 +121,7 @@ Please only provide one of each, instead of providing multiple versions of each.
 
 >eg: Drew: Drewniverse_Topics_MealsThatHelpYou_540x232px.jpg eg: NEIT: >TechLife_Topics_ComeJoinUsAtNEIT_540x232px.jpg
 
+
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/back-end%20article.png)
 
 
