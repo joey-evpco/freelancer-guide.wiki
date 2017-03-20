@@ -1,18 +1,24 @@
-#Basecamp
+# Basecamp
 
 1. Each content item get it's own basecamp todo (articles and email no longer share todos)
 2. Assignments will be made on the "assignments" todolist on basecam
 # Production Line
 
-Assignmen
+![Assignment Todo](https://github.com/joey-evpco/freelancer-guide/blob/master/BC%20assignment%20todo.png)
+
+# Production Line
+
+Check the *Assignment* todo list to see who's assigned to each role below:
+
+## Content
 
 1. Writer
 2. Proofreader
 3. Photo Editor
-4. Content Loader (Karen) / Email Manager (Anca) / Design (John)
-6. Quality Control (Rob)
-
-
+4. Content Loader (content), Anca (emails)
+5. Quality Control
+6. Joey Azoulai
+7. Program Manager
 
 
 
