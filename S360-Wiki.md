@@ -1,6 +1,4 @@
-# S360 Basecamp Projects
-
-## The "Assignments" todo list
+# Basecamp
 
 - Each client has their own project on Basecamp.
 - Each basecamp project has a todo list named "Assignments"
@@ -23,26 +21,8 @@ Below is the general order that todos should be handed off and the responsibilit
 3. [Photo Editor](https://github.com/joey-evpco/freelancer-guide/wiki/Photo-Editor)
 4. [Content Loader](https://github.com/joey-evpco/freelancer-guide/wiki/Content-Loader)
 5. [Quality Control](https://github.com/joey-evpco/freelancer-guide/wiki/Quality-Control) / [Email Manager]() (Anca)
-6. [Editor]() (Joey)
+6. [Editor](https://github.com/joey-evpco/freelancer-guide/wiki/Editor) (Joey)
 7. [Program Manager]()
-
-
-
-
-
- 
-
-
-
-
-
-
-## 7. Program Manager
-
-- All content that is assigned to you can be sent to the client for approval.
-- Send client feedback through the Writer's assignment todo and notify the Writer as well as Joey.
-- Reassign any todos that need to go back to the Writer
-- If the client has approved the content, mark to todo as complete.
 
 # Time Tracking
 
