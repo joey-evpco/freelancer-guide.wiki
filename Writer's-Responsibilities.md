@@ -8,9 +8,11 @@
 - Going forward, emails, articles, etc each get their own google doc.
 - The Google doc should be created in each clients "Content" folder on GDrive.
 - Attach the Google Doc to the basecamp todo.
-- Follow guidelines for each content type
- - [Emails](https://github.com/joey-evpco/freelancer-guide/wiki/Creating-Emails)
- - [Articles](https://github.com/joey-evpco/freelancer-guide/wiki/Articles)
+
+*Follow guidelines for each content type*
+
+> [Emails](https://github.com/joey-evpco/freelancer-guide/wiki/Creating-Emails)
+> [Articles](https://github.com/joey-evpco/freelancer-guide/wiki/Articles)
 
 ### 3. Create Program Item
 
