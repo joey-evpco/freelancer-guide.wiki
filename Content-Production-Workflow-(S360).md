@@ -34,18 +34,21 @@ Below is the general order that todos should be handed off and the responsibilit
 
 - Edit photos as indicated in the Google Doc and post on Basecamp.
 - Assign the todo to the Content Loader (articles, videos, and other content) or to the Email Manager (emails).
+- Emails and Articles no longer share a basecamp todo, so you'll be assigned the email photo and article photo in separate todos.  
 
 ## 4. Content Loader (content), Email Manager (emails)
 
 - Load content as indicated by the Google Doc.
 - If you're missing any tags, roles, etc, contact the Writer for clarification.
+- Cut and paste the preview link into the basecamp todo
 - If you're being asked to update an existing article, please assign to Rob instead. 
 
 ## 5. Quality Control
 
 - When QC approved, assign to Joey for final approval.
 - If you need clarification on an item, please notify the Writer or other responsible party.
-- Leave content inactive; Mark will make content live when he gets client approval
+- You can comment on anything you want me to consider while I'm review the QC-approved content.
+- Leave content inactive; Program Manager will make content live when he gets client approval
  
 ## 6. Editor (Joey)
 
@@ -55,7 +58,7 @@ Below is the general order that todos should be handed off and the responsibilit
 ## 7. Program Manager
 
 - All content that is assigned to you can be sent to the client for approval.
-- Cut and paste client feedback into the Writer's assignment todo and notify the Writer as well as Joey.
+- Send client feedback through the Writer's assignment todo and notify the Writer as well as Joey.
 - Reassign any todos that need to go back to the Writer
 - If the client has approved the content, mark to todo as complete.
 
@@ -75,7 +78,25 @@ The timer will start in your Timeneye dashboard. (https://track.timeneye.com/das
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/timeneye%20interface.png)
 
-# Emails
+# Content
+
+## Emails
+
+Below are the only merge fields that can be used for emails. **Writers**, please refer to this list when you're choosing merge fields and **Proofreaders** please correct if a merge field is used that is not on the list below.
+
+[SITE_NAME]]
+
+[[SITE_URL]]
+
+[[COLLEGE_NAME]]
+
+[[FIRST_NAME]]
+
+[[LAST_NAME]]
+
+[[EMAIL_ADDRESS]]
+
+[[LOGIN_TOKEN]]
 
 - add info about merge tags
 - only subject line and preheader
