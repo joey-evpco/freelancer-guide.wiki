@@ -1,3 +1,7 @@
+# Introduction
+
+The goals of the S360 wiki is to document everything you need to know to work on S360 assignments. Contact Joey if you have any question or comments about this wiki.
+
 # Basecamp
 
 - Each client has their own project on Basecamp.
