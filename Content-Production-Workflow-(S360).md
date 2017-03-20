@@ -6,6 +6,8 @@
 - Each job is assigned to the person responsible for that assignment, whether they are currently working on something for that client or not.)
 - Each assignment todo will also be used for all general discussions and requests.
 
+** See screenshot of an example "Assignments" todo list below:**
+
 ![Assignment Todo](https://github.com/joey-evpco/freelancer-guide/blob/master/BC%20assignment%20todo.png)
 
 
