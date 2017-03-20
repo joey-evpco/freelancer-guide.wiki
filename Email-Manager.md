@@ -8,4 +8,4 @@ Anca,
 
 - Writers will also address client feedback by making edits directly in the email.
 
-- I provided the writers [guidelines on creating] emails (https://github.com/joey-evpco/freelancer-guide/wiki/Create-Emails). If you have any comments, please let me know.
+- I provided the writers [guidelines on creating emails](https://github.com/joey-evpco/freelancer-guide/wiki/Create-Emails). If you have any comments, please let me know.
