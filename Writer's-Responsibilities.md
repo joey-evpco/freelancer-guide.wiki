@@ -8,11 +8,9 @@
 - Going forward, emails, articles, etc each get their own google doc.
 - The Google doc should be created in each clients "Content" folder on GDrive.
 - Attach the Google Doc to the basecamp todo.
-
-### See details for various content types
+- Follow guidelines for each content type
  - [Emails](https://github.com/joey-evpco/freelancer-guide/wiki/Creating-Emails)
  - [Articles](https://github.com/joey-evpco/freelancer-guide/wiki/Articles)
-
 
 # Step 3: Create Program Item
 
@@ -20,15 +18,10 @@
 - Create content item. See how [here](https://github.com/joey-evpco/freelancer-guide/wiki/Create-New-Content-Item). 
 - Add the preview link to the Basecamp todo. See how [here](https://github.com/joey-evpco/freelancer-guide/wiki/Preview-Article)
 
->See details on how to:
-
->- [Create an article](https://github.com/joey-evpco/freelancer-guide/wiki/Create-New-Content-Item)
-
->- [Create an email](https://github.com/joey-evpco/freelancer-guide/wiki/Creating-Emails)
-
 Step #4: Re-assign
 
-- When the content is ready for submission, assign the todo to the Proofreader
+- If image changes are needed, assign to Photo Editor
+- If only copy was changes, assign to Proofreader.
 
 Step #5: Make Edits
 
