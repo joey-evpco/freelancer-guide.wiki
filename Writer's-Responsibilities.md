@@ -12,7 +12,7 @@
 *Follow guidelines for each content type*
 
 - [Emails](https://github.com/joey-evpco/freelancer-guide/wiki/Create-Emails)
-- [Articles](https://github.com/joey-evpco/freelancer-guide/wiki/Articles)
+- [Articles](https://github.com/joey-evpco/freelancer-guide/wiki/Create-Article)
 
 ### 3. Create Program Item
 
