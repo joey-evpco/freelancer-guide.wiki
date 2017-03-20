@@ -5,7 +5,7 @@
 
 ![Assignment Todo](https://github.com/joey-evpco/freelancer-guide/blob/master/BC%20assignment%20todo.png)
 
-#Production Line
+# Production Line
 
 Check the *Assignment* todo list to see who's assigned to each role below:
 
@@ -20,6 +20,8 @@ Check the *Assignment* todo list to see who's assigned to each role below:
 # Time Tracking
 
 You will get an invite to a time tracking app called Timeneye. If you use Chrome, you can download this [addon](https://chrome.google.com/webstore/detail/timeneye-widget/bkahonfnnidbeekmmfklgfmodagnngfb?hl=en) and track time directly in basecamp.
+
+![timeneye](https://github.com/joey-evpco/freelancer-guide/blob/master/time%20tracking%20in%20BC.png)
 
 
 
