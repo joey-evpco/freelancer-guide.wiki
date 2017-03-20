@@ -3,18 +3,18 @@
 ## The "Assignments" todo list
 
 - Each client has their own project on Basecamp.
-- Each basecamp project has a todo list named, "Assignments"
+- Each basecamp project has a todo list named "Assignments"
 - The "Assignments" todo list has a set of todos that indicate who is responsible for each assignment.
 - Your assignment todo will also be used for all general discussions and requests about that particular client.
 - Please don't mark your assignment todo as complete or reassign your assignment todo to someone else.
 
-**See screenshot of an example "Assignments" todo list below:**
+**Below is an example "Assignments" todo list:**
 
 ![Assignment Todo](https://github.com/joey-evpco/freelancer-guide/blob/master/BC%20assignment%20todo.png)
 
 # Production Line
 
-Below is the general order that todos should be handed off and some details specific to each role.
+Below is the general order that todos should be handed off and the responsibilities of each assignment:
 
 ## 1. **Writer**
 
