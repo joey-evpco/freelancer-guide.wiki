@@ -18,7 +18,7 @@ The goals of the S360 wiki is to document everything you need to know to work on
 
 Below is the general order that todos should be handed off and the responsibilities of each assignment.
 
-**Click on your assignment** for details on on your assignment
+**Important** Click on your role for details.
 
 1. [Writer](https://github.com/joey-evpco/freelancer-guide/wiki/Writer's-Responsibilities)
 2. [Proofreader](https://github.com/joey-evpco/freelancer-guide/wiki/Proofreader)
