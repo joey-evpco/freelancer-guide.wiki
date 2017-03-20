@@ -10,6 +10,3 @@ Create or edit the metadata for the content:
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/back-end%20article.png)
 
-Click the "Preview Article" button and paste the url from the resulting page into the basecamp todo
-
-![](https://github.com/joey-evpco/freelancer-guide/blob/master/preview%20article%20button.png)
