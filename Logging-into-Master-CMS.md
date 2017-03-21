@@ -26,6 +26,16 @@ If you click "Articles," a list of articles will appear. From here you can view 
 
 ![article library results](https://github.com/joey-evpco/freelancer-guide/blob/master/article%20library%20results.png)
 
+### Turning on Edit Mode from the Front-End
+
+If you're viewing content from the front end, you can access the edit interface by turning on Edit Mode.
+
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/S360%20edit%20mode%20on.png)
+
+Click on the preview link for the article and click edit mode:
+
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/s360%20edit%20article.png)
+
 
 
 
