@@ -18,7 +18,7 @@ The search results will appear below; clients may have multiple programs listed 
 
 ![View or Create Article](https://github.com/joey-evpco/freelancer-guide/blob/master/View%20or%20create%20article.png)
 
-View Client's Article Library
+### View Client's Article Library
 
 ![article library results](https://github.com/joey-evpco/freelancer-guide/blob/master/article%20library%20results.png)
 
