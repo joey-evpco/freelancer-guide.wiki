@@ -1,9 +1,15 @@
-### 1. Load Content
+### 1. Update exisiting article
 
-- Load the content in the article that the writer created in the system.
+* We are working toward having the writer create content items in the system.
 
-- The writer will provide a preview link to the correct program item in the basecamp todo.
+* All the metadata should already in place for you when you are loading.
 
-- The writer should have also created the metadata for the article
+* Please check the basecamp thread for a preview link provided by the writer.
 
-- If you're missing any tags, roles, etc, contact the Writer for clarification.
+* This will take some transition time to institute as we already have content in the pipeline that hasn't followed these steps.
+
+### 2. Direct questions to the person responsible.
+
+* If you need clarification about metadata or other Editorial questions, please ask the Writer directly.
+
+* If you need help with formatting or loading, please ask Rob directly.
