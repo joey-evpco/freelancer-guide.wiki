@@ -26,6 +26,14 @@ If you click "Articles," a list of articles will appear. From here you can view 
 
 ![article library results](https://github.com/joey-evpco/freelancer-guide/blob/master/article%20library%20results.png)
 
+### Create or Edit Article
+
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/S360%20create%20article.png)
+
+## 3. Create Metadata
+
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/back-end%20article.png)
+
 ### Access Edit Interface from the Front End
 
 If you're viewing content from the front end, you can access the edit interface by turning on Edit Mode.
