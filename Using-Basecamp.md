@@ -6,7 +6,7 @@
 
 * If you are assigned to work on a particular client, you'll be assigned a to-do in the "Assignments" to-do list.
 
-* The name of your "Assignments" to-do will include the name of the program and the name of your role (i.e., Drewniverse Writing).
+* The name of your "Assignments" to-do will include the name of the program and the name of your role (i.e., PaceBound Writing).
 
 * Your assignment to-do will be used for all general requests and discussion regarding your role for that particular client.
 
