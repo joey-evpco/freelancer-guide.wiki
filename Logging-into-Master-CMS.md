@@ -1,6 +1,10 @@
 If you've been granted access to the Evolution Labs Master CMS, you can [login here](https://360suite.evpco.com/360admin/login)
 
+Once you're logged into the Master CMS, you will see the admin panel. Using the menu navigation on the left side, click on Organizations > Programs to access the search field. 
+
 ![Search for Client Programs](https://github.com/joey-evpco/freelancer-guide/blob/master/EL360%20program%20search.png)
+
+The search results will appear below; clients may have multiple programs listed for different roles (i.e Recruit, Recruit Parent, etc.)
 
 ![Log into client program](https://github.com/joey-evpco/freelancer-guide/blob/master/El360%20log%20into%20program.png)
 
