@@ -1,3 +1,7 @@
+### Log Into Client Programs
+
+[See how here]([See how here.](https://github.com/joey-evpco/freelancer-guide/wiki/Logging-into-Master-CMS)).
+
 ## Edit and existing article
 
 You can view and edit an article, click the "edit mode" button.
