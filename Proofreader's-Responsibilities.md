@@ -10,7 +10,7 @@
 
 * Assign directly to the Content Loader if no images or clarification is needed
 
-### 3. [Proofread directly in the CMS](https://github.com/joey-evpco/freelancer-guide/wiki/Using-the-Content-Management-System-(CMS)
+### 3. [Proofread directly in the CMS](https://github.com/joey-evpco/freelancer-guide/wiki/Using-the-Content-Management-System-(CMS))
 
 * If the Writer makes any edits after the content has already been loaded into the CMS, they will assign to you again for proofing.
 
