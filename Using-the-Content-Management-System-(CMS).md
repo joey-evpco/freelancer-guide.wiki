@@ -26,7 +26,7 @@ If you click "Articles," a list of articles will appear. From here you can view 
 
 ![article library results](https://github.com/joey-evpco/freelancer-guide/blob/master/article%20library%20results.png)
 
-### Turning on Edit Mode from the Front-End
+### Access Edit Interface from the Front End
 
 If you're viewing content from the front end, you can access the edit interface by turning on Edit Mode.
 
