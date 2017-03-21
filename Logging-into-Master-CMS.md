@@ -22,6 +22,8 @@ Once you log into the client program, a new tab in your browser will open with t
 
 ### View Client's Article Library
 
+If you click "Articles," a list of articles will appear. From here you can view and edit articles. You can also use the Advanced Search fields to filter the list of articles.
+
 ![article library results](https://github.com/joey-evpco/freelancer-guide/blob/master/article%20library%20results.png)
 
 
