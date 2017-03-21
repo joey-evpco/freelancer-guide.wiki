@@ -40,5 +40,7 @@ Please follow the steps below when starting a new assignment:
 
 * If copy was edited, reassign to Proofreader.
 
+* We highly recommend using [Grammarly](https://github.com/joey-evpco/freelancer-guide/wiki/Grammarly) when editing in the CMS
+
 
 
