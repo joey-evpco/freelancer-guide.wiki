@@ -16,7 +16,7 @@ Please follow the steps below when starting a new assignment:
 
 * Attach the Google Doc to the basecamp to-do.
 
-### 3. Create Placeholder Content in the CMS.
+### 3. Create placeholder in the CMS for each content item.
 
 * Create a new content in the client's program.
 
