@@ -8,3 +8,11 @@ The search results will appear below; clients may have multiple programs listed 
 
 ![Log into client program](https://github.com/joey-evpco/freelancer-guide/blob/master/El360%20log%20into%20program.png)
 
+![Client Program Admin](https://github.com/joey-evpco/freelancer-guide/blob/master/client%20program%20admin%20area%201.png)
+
+![article library results](https://github.com/joey-evpco/freelancer-guide/blob/master/article%20library%20results.png)
+
+![View or Create Article](https://github.com/joey-evpco/freelancer-guide/blob/master/View%20or%20create%20article.png)
+
+
+
