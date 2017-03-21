@@ -9,7 +9,7 @@ Below is the general order that todos should be handed off and the responsibilit
 **Important** Click on your role for details.
 
 1. [Writer](https://github.com/joey-evpco/freelancer-guide/wiki/Writer's-Responsibilities)
-2. [Proofreader](https://github.com/joey-evpco/freelancer-guide/wiki/Proofreader)
+2. [Proofreader](https://github.com/joey-evpco/freelancer-guide/wiki/Proofreader's-Responsibilities)
 3. [Photo Editor](https://github.com/joey-evpco/freelancer-guide/wiki/Photo-Editor)
 4. [Content Loader](https://github.com/joey-evpco/freelancer-guide/wiki/Content-Loader), OR...
 4. [Email Manager](https://github.com/joey-evpco/freelancer-guide/wiki/Email-Manager)(Anca)
