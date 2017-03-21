@@ -1,5 +1,16 @@
-### Guidelines specific to Content Type
+### Content Type
+
+Click on one of the content types below to view guidelines specific to that type of content.
 
 * Email
 * Article
 * Video
+
+### Metadata
+
+Click [here](https://github.com/joey-evpco/freelancer-guide/wiki/Article-Metadata) for an explanation of what metadata is needed and available for each S360 content item, including:
+
+* Content Type
+* Programs
+* Access Roles
+* Categories / DDE Tags
