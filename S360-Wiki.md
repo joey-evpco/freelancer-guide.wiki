@@ -1,8 +1,8 @@
 # Table of Contents
 
-* Assignment Hand-offs
-* Time Tracking
-* Content Management System
+1. Assignment Hand-offs
+2. Time Tracking
+3. [Content Management System](https://github.com/joey-evpco/freelancer-guide/wiki/Using-the-Content-Management-System-(CMS))
  
 Time Tracking
 
