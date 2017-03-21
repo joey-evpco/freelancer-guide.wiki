@@ -13,3 +13,7 @@
 * If you need clarification about metadata or other Editorial questions, please ask the Writer directly.
 
 * If you need help with formatting or loading, please ask Rob directly.
+
+### Reassign to Quality Control
+
+* When everything is in place, please assign directly to Rob for QC
