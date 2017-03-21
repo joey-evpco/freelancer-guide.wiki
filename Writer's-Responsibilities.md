@@ -26,11 +26,11 @@ Please follow the steps below when starting a new assignment:
 
 * Cut and paste the preview link into the basecamp to-do
 
-#### [4. Re-assign To-do](https://github.com/joey-evpco/freelancer-guide/wiki/Production-Line)
+#### 4. Re-assign To-do
 
-- If images are needed, assign to Photo Editor.
+* If images are needed, assign to Photo Editor.
 
-- If not, assign to Proofreader.
+* If not, assign to Proofreader.
 
 #### 5. Make Edits
 
