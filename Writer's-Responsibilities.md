@@ -9,11 +9,6 @@
 - The Google doc should be created in each clients "Content" folder on GDrive.
 - Attach the Google Doc to the basecamp todo.
 
-*Follow guidelines for each content type*
-
-- [Emails](https://github.com/joey-evpco/freelancer-guide/wiki/Create-Emails)
-- [Articles](https://github.com/joey-evpco/freelancer-guide/wiki/Selecting-Images)
-
 ### 3. Create Program Item
 
 - Log into the client's program. [See how here.](https://github.com/joey-evpco/freelancer-guide/wiki/Logging-into-Master-CMS)
