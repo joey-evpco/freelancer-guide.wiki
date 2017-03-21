@@ -7,7 +7,7 @@
  
 #### [2. Time Tracking](https://github.com/joey-evpco/freelancer-guide/wiki/Time-Tracking)
 
-* A tutorial on using Timeneye for time tracking
+* A tutorial on using [Timeneye](https://www.timeneye.com/en/home) for time tracking
 * Link to a handy Chrome add-on for tracking time right in basecamp
 
 #### [3. Content Management System](https://github.com/joey-evpco/freelancer-guide/wiki/Using-the-Content-Management-System-(CMS))
