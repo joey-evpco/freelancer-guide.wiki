@@ -1,6 +1,6 @@
 Please follow the steps below when starting a new assignment:
 
-#### 1. Create a Basecamp to-do for each content item
+#### 1. Create a Basecamp to-do for each content item.
 
 * Add the to-do in the "Content" to-do list within the client's basecamp project. 
 
@@ -8,7 +8,7 @@ Please follow the steps below when starting a new assignment:
 
 * Assign the to-do to yourself.
 
-#### 2. Create a Google Doc for each content item
+#### 2. Create a Google Doc for each content item.
 
 * Create the Google doc in the client's "Content" folder on Google Drive 
 
@@ -16,7 +16,7 @@ Please follow the steps below when starting a new assignment:
 
 * Attach the Google Doc to the basecamp to-do.
 
-#### [3. Create Placeholder Content in the CMS]((https://github.com/joey-evpco/freelancer-guide/wiki/Using-the-Content-Management-System-(CMS)))
+#### 3. Create Placeholder Content in the CMS.
 
 * Create a new content in the client's program.
 
