@@ -1,30 +1,44 @@
-### 1. Create a Basecamp Todo
+Please follow the steps below when starting a new assignment:
 
-- Going forward, emails, articles, etc each get their own basecamp todo
-- Todo should be created in each client's "Content" todo list.
+#### 1. Create a Basecamp to-do for each content item
 
-### 2. Create a Google Doc
+* Add the to-do in the "Content" to-do list within the client's basecamp project. 
 
-- Going forward, emails, articles, etc each get their own google doc.
-- The Google doc should be created in each clients "Content" folder on GDrive.
-- Attach the Google Doc to the basecamp todo.
+* Each content type should get it's own basecamp todo even if they go together (i.e. emails, articles, etc).
 
-### 3. Create Content In Program
+* Assign the to-do to yourself.
 
-- Log into the client's program. [See how here.](https://github.com/joey-evpco/freelancer-guide/wiki/Logging-into-Master-CMS)
-- Create content item. [See how here](https://github.com/joey-evpco/freelancer-guide/wiki/Create-Article). 
-- Add the preview link to the Basecamp todo. [See how here](https://github.com/joey-evpco/freelancer-guide/wiki/Preview-Article)
+#### 2. Create a Google Doc for each content item
 
-### 4. Re-assign Todo
+* Create the Google doc in the client's "Content" folder on Google Drive 
 
-- If image changes are needed, assign to Photo Editor
+* Each content type should get it's own Google Doc even if they go together (i.e. emails, articles, etc) 
+
+* Attach the Google Doc to the basecamp to-do.
+
+#### [3. Create Placeholder Content in the CMS]((https://github.com/joey-evpco/freelancer-guide/wiki/Using-the-Content-Management-System-(CMS)))
+
+* Create a new content in the client's program.
+
+* Add working title, generate the URL, add all necessary metadata.
+ 
+* Save the article as a draft.
+
+* Cut and paste the preview link into the basecamp to-do
+
+#### [4. Re-assign To-do](https://github.com/joey-evpco/freelancer-guide/wiki/Production-Line)
+
+- If images are needed, assign to Photo Editor.
+
 - If not, assign to Proofreader.
 
-### 5. Make Edits
+#### 5. Make Edits
 
-- If needed, the Program Manager will reassign the todo to you for edits and provide client feedback
--  Please make the edits directly in the program instead of the Google Doc. [See how here](https://github.com/joey-evpco/freelancer-guide/wiki/Edit-Article)
-- When edits have been made reassign back the todo to the proofreader.
+* The Program Manager, Quality Controller, or Editor may reassign content back to your for edits. They will provide details about what's needed.
+
+* Please make any necessary changes [directly in the program](https://github.com/joey-evpco/freelancer-guide/wiki/Using-the-Content-Management-System-(CMS))
+
+* If copy was edited, reassign to Proofreader.
 
 
 
