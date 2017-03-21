@@ -16,7 +16,7 @@
 
 ### 3. Create Program Item
 
-- Log into the client's program
+- Log into the client's program. [See how here.](https://github.com/joey-evpco/freelancer-guide/wiki/Logging-into-Master-CMS)
 - Create content item. [See how here](https://github.com/joey-evpco/freelancer-guide/wiki/Create-Article). 
 - Add the preview link to the Basecamp todo. [See how here](https://github.com/joey-evpco/freelancer-guide/wiki/Preview-Article)
 
