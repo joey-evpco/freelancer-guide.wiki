@@ -1,4 +1,4 @@
-### Selecting Poster Image
+### Select Poster Image
 
 The poster image is the still that the video player displays before the video is played. We generally don't use the default video image so that we can control the image quality and maintain a visual consistency throughout our program.
 
@@ -8,6 +8,6 @@ The poster image is the still that the video player displays before the video is
 
 Generally, YouTube is the only platform that we can use to curate videos. Please provide the URL to the youtube video with our submission.
 
-### Writer an Introduction
+### Write Introduction
 
 The introductory paragraph should generally be around 50 to 100 words.
