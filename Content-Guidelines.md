@@ -2,7 +2,7 @@
 
 Click on one of the content types below to view guidelines specific to that type of content.
 
-* Email
+* [Email](https://github.com/joey-evpco/freelancer-guide/wiki/Emails-Guidelines)
 * Article
 * Video
 
