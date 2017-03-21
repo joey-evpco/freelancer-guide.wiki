@@ -1,3 +1,10 @@
+### You'll Be Invited to a Basecamp Project For Each Client You Work On
+
+To view all of your current assignments, you can visit the "Me" section in basecamp (as seen in the screen shot below).
+
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/basecamp-me.png)
+
+
 ### Every Project has an "Assignments" to-do list
 
 (see screenshot)
@@ -11,6 +18,7 @@
 * Your assignment to-do will be used for all general requests and discussion regarding your role for that particular client.
 
 * Please **don't reassign or mark your assignment to-do as complete** because it is used by everyone else to know who to go to when something is needed by your role for that client.
+
 
 ### Every Project has a "Content" to-do list
 
