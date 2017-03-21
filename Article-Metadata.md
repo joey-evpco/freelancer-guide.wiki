@@ -11,7 +11,7 @@ Choose 1 from the list:
 
 Choose 1 from the list:
 
-- P360 (*note: from parent content*)
+- P360 (*note: for parent content*)
 - S360 (*note: for student content*)
 
 ### Access Roles
