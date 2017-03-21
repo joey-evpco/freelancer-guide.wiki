@@ -12,6 +12,8 @@ The search results will appear below; clients may have multiple programs listed 
 
 ### Log Into Client Program
 
+Once you log into the client program, a new tab in your browser will open with that client's admin page. You can now close the Master CMS web page, if you like.
+
 ![Log into client program](https://github.com/joey-evpco/freelancer-guide/blob/master/El360%20log%20into%20program.png)
 
 ![Client Program Admin](https://github.com/joey-evpco/freelancer-guide/blob/master/client%20program%20admin%20area%201.png)
