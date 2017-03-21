@@ -3,8 +3,8 @@
 Click on one of the content types below to view guidelines specific to that type of content.
 
 * [Email](https://github.com/joey-evpco/freelancer-guide/wiki/Emails-Guidelines)
-* Article
-* Video
+* [Article](https://github.com/joey-evpco/freelancer-guide/wiki/Article-Guidelines)
+* [Video](https://github.com/joey-evpco/freelancer-guide/wiki/Video-Guidelines)
 
 ### Metadata
 
