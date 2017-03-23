@@ -26,6 +26,10 @@ Please follow the steps below when starting a new assignment:
 
 * Cut and paste the preview link into the basecamp to-do
 
+**This is what the todo will look like for an email**
+
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/basecamp%20email%20links.png)
+
 ### 4. Re-assign To-do
 
 * If images are needed, assign to Photo Editor.
