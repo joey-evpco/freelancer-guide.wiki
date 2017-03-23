@@ -8,6 +8,8 @@ Please follow the steps below when starting a new assignment:
 
 * Assign the to-do to yourself.
 
+![Content To-do List](https://github.com/joey-evpco/freelancer-guide/blob/master/Content%20To-Dos.png)
+
 ### 2. Create a Google Doc for each content item.
 
 * Create the Google doc in the client's "Content" folder on Google Drive 
