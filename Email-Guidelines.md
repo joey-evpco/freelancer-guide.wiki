@@ -24,6 +24,8 @@ Include double brackets on either side of the merge field. [[ ]]
 
 * [[COLLEGE_NAME]]
 
+* [[COLLEGE_NAME_SHORT]]
+
 * [[FIRST_NAME]]
 
 * [[LAST_NAME]]
