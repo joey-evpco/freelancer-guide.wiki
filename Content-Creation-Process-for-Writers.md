@@ -92,12 +92,13 @@ For your reference, content production generally follows this order:
 4. Content Loader OR Email Manager (depending on content type)
 5. Quality Control
 6. Program Manager
+7. Content Director
 
 ### 5. Make Edits as needed
 
 1. The Program Manager, Quality Controller, or Editor may reassign content back to your for edits. They will provide details about what's needed.
 
-2. Please make any necessary changes directly in the CMS
+2. Once the content has been loaded, please make any necessary changes directly in the CMS
 
 3. Always assign to Proofreader if you make copy changes.
 
