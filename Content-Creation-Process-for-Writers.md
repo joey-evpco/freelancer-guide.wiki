@@ -16,7 +16,7 @@ Please follow the steps below when starting a new assignment:
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/S360%20create%20article.png)
 
-5. Add a working title, generate the URL, add provide all necessary metadata. See details [here](https://github.com/joey-evpco/freelancer-guide/wiki/Article-Metadata).
+5. Add a working title, generate the URL, add provide all [necessary metadata](https://github.com/joey-evpco/freelancer-guide/wiki/Article-Metadata).
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/back-end%20article.png)
 
@@ -29,13 +29,14 @@ Please follow the steps below when starting a new assignment:
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/article_edit_url.png)
 
 
+
 ## Create to-dos in Basecamp for each content item
+
+1. Create a to-do in the "Content" to-do list of the client's basecamp project. 
 
 ![Content To-do List](https://github.com/joey-evpco/freelancer-guide/blob/master/Content%20To-Dos.png)
 
-1. **Create to-do**: Add the to-do in the "Content" to-do list within the client's basecamp project. 
-
-2. **Assign todo:** (To yourself)
+2. Assign the to-do to yourself
 
 3. **Add first comment:** The naming convention for the todo and the first message in the to-do discussion thread should contain key info that everyone involved will refer to throughout the development process.
 
