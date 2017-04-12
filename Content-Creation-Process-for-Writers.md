@@ -39,17 +39,25 @@ Joey Azoulai, Content Director
 
 # Step 3
 
-## Create a Google Doc for each content item in the clients folder
+## Create a Google Doc in the client's folder
 
-1. Create the Google doc in the client's "Content" folder on Google Drive 
+1. Create a new Google doc in the client's "content" folder on GDrive folder. (folder structure may vary slightly for each client)
 
-2. Content that goes together (i.e. emails with corresponding articles) can share the same doc so that they can be easily referenced during development. 
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/s360_client_folder.png)
 
-3. Attach the Google Doc to the basecamp to-do.
+2. Title the document with the same naming convention as the basecamp to-do.
+
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/gdoc_naming_convention.png)
+
+3. Provide key reference information at the top of the document.
+
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/google_doc_meta.png)
+
+*Note: content that goes together (i.e. emails with corresponding articles) can share the same doc so that they can be easily referenced during development.* 
 
 # Step 3
 
-## Create to-dos in Basecamp for each content item
+## Create a to-do in Basecamp
 
 1. Create a to-do in the "Content" to-do list of the client's basecamp project. 
 
