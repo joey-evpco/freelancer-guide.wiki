@@ -1,7 +1,5 @@
 Please follow the steps below when starting a new assignment:
 
-# Content Management System
-
 ## Create new content in the CMS as a placeholder.
 
 1. Log into the Master CMS here: https://360suite.evpco.com/360admin/login
