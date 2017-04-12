@@ -14,7 +14,7 @@ Please follow the steps below when starting a new assignment:
 
 * Create the Google doc in the client's "Content" folder on Google Drive 
 
-* Each content type should get it's own Google Doc even if they go together (i.e. emails, articles, etc) 
+* Content that goes together (i.e. emails with corresponding articles) can share the same doc so that they can be easily referenced. 
 
 * Attach the Google Doc to the basecamp to-do.
 
