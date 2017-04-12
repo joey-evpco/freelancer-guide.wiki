@@ -29,6 +29,10 @@ Please follow the steps below when starting a new assignment:
  
 * Save the article as a draft.
 
+* Cut/paste the basecamp to-to url into the articles metadata
+
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/basecamp%20field.png)
+
 * Cut and paste the preview link into the basecamp to-do
 
 **This is what the to-do will look like for an email**
