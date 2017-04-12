@@ -8,7 +8,7 @@ Please follow the steps below when starting a new assignment:
 
 * Assign the to-do to yourself.
 
-See more details about working in Basecamp [here](https://github.com/joey-evpco/freelancer-guide/wiki/Using-Basecamp)
+*See more details about working in Basecamp [here](https://github.com/joey-evpco/freelancer-guide/wiki/Using-Basecamp)*
 
 ![Content To-do List](https://github.com/joey-evpco/freelancer-guide/blob/master/Content%20To-Dos.png)
 
