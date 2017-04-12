@@ -1,29 +1,29 @@
 Please follow the steps below when starting a new assignment:
 
-# 1. Basecamp
+# Basecamp
 
 ## Create to-dos for each content item
 
 ![Content To-do List](https://github.com/joey-evpco/freelancer-guide/blob/master/Content%20To-Dos.png)
 
-* Add the to-do in the "Content" to-do list within the client's basecamp project. 
+1. Add the to-do in the "Content" to-do list within the client's basecamp project. 
 
-* Each content type should get it's own basecamp todo even if they go together (i.e. emails, articles, etc).
+2. Each content type should get it's own basecamp todo even if they go together (i.e. emails, articles, etc).
 
-* Assign the to-do to yourself.
+3. Assign the to-do to yourself.
 
-*See more details about working in Basecamp [here](https://github.com/joey-evpco/freelancer-guide/wiki/Using-Basecamp).*
+* See how we set up our Basecamp projects [here](https://github.com/joey-evpco/freelancer-guide/wiki/Using-Basecamp).*
 
 
-# 2. Google Docs
+# Google Docs
 
 ## Create a Google Doc for each content item in the clients folder
 
-* Create the Google doc in the client's "Content" folder on Google Drive 
+1. Create the Google doc in the client's "Content" folder on Google Drive 
 
-* Content that goes together (i.e. emails with corresponding articles) can share the same doc so that they can be easily referenced. 
+2. Content that goes together (i.e. emails with corresponding articles) can share the same doc so that they can be easily referenced during development. 
 
-* Attach the Google Doc to the basecamp to-do.
+3. Attach the Google Doc to the basecamp to-do.
 
 # 3. CMS
 
