@@ -26,10 +26,10 @@ Please follow the steps below when starting a new assignment:
 
 &. Cut/paste the url new article (edit mode) into the basecamp to-do (see below).
 
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/article_edit_url.png)
 
-# Basecamp
 
-## Create to-dos for each content item
+## Create to-dos in Basecamp for each content item
 
 ![Content To-do List](https://github.com/joey-evpco/freelancer-guide/blob/master/Content%20To-Dos.png)
 
