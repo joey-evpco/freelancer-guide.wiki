@@ -12,7 +12,7 @@ Please follow the steps below when starting a new assignment:
 
 3. Assign the to-do to yourself.
 
-* See how we set up our Basecamp projects [here](https://github.com/joey-evpco/freelancer-guide/wiki/Using-Basecamp).*
+*See how we set up Basecamp projects [here](https://github.com/joey-evpco/freelancer-guide/wiki/Using-Basecamp).*
 
 
 # Google Docs
