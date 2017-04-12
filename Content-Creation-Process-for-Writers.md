@@ -5,7 +5,9 @@ Please follow the process detailed below for each content item you work on. The 
 While there are many steps to follow to ensure that everything is properly set-up, this process will eventually become second nature and the administrative overhead should be pretty minimal. However, we're always happy for feedback on this process as we work toward the goal of a smoothly running production line, clear accountability, and minimal administrative overhead.
 
 Thank you!
+
 **Joey Azoulai**
+
 *Director of Content*
 
 # Step 1
