@@ -6,7 +6,7 @@ Please follow the steps below when starting a new assignment:
 
 ![Content To-do List](https://github.com/joey-evpco/freelancer-guide/blob/master/Content%20To-Dos.png)
 
-1. **Create tod-do**: Add the to-do in the "Content" to-do list within the client's basecamp project. 
+1. **Create to-do**: Add the to-do in the "Content" to-do list within the client's basecamp project. 
 
 2. **Assign todo:** (To yourself)
 
