@@ -38,12 +38,11 @@ Please follow the steps below when starting a new assignment:
 
 2. Assign the to-do to yourself
 
-3. **Add first comment:** The naming convention for the todo and the first message in the to-do discussion thread should contain key info that everyone involved will refer to throughout the development process.
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/assign-to-do.png)
+
+3. Add the first comment to the to-do discussion thread, which should contain the key info that everyone involved will refer to throughout the development process.
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/bc_todo_key_info.png)
-
-*See how we set up Basecamp projects [here](https://github.com/joey-evpco/freelancer-guide/wiki/Using-Basecamp).*
-
 
 # Google Docs
 
