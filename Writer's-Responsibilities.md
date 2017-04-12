@@ -2,6 +2,8 @@ Please follow the steps below when starting a new assignment:
 
 ### 1. Create a Basecamp to-do for each content item.
 
+![Content To-do List](https://github.com/joey-evpco/freelancer-guide/blob/master/Content%20To-Dos.png)
+
 * Add the to-do in the "Content" to-do list within the client's basecamp project. 
 
 * Each content type should get it's own basecamp todo even if they go together (i.e. emails, articles, etc).
@@ -10,7 +12,6 @@ Please follow the steps below when starting a new assignment:
 
 *See more details about working in Basecamp [here](https://github.com/joey-evpco/freelancer-guide/wiki/Using-Basecamp).*
 
-![Content To-do List](https://github.com/joey-evpco/freelancer-guide/blob/master/Content%20To-Dos.png)
 
 ### 2. Create a Google Doc for each content item.
 
