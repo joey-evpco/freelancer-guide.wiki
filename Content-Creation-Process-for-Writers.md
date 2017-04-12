@@ -33,11 +33,11 @@ Joey Azoulai, Content Director
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/basecamp%20field.png)
 
-&. Cut/paste the url new article (edit mode) into the basecamp to-do (see below).
+7. Cut/paste the url new article (edit mode) into the basecamp to-do (see below).
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/article_edit_url.png)
 
-# Step 3
+# Step 2
 
 ## Create a Google Doc in the client's folder
 
@@ -71,9 +71,9 @@ Joey Azoulai, Content Director
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/basemcamp_to-do-first%20message.png)
 
-Step 4
+# Step 4
 
-# Develop Content
+## Develop Content
 
 Refer to these templates for guidelines:
 
@@ -83,9 +83,9 @@ Refer to these templates for guidelines:
 * [Video Template](https://docs.google.com/document/d/1z6_YzCY6k8V95Zhb_-BfnK-PFngpSf1w11KTM_e79Dc/edit)
 * [Messages Template](https://docs.google.com/document/d/1WbOgvW2-LsnvFExJ5c2JwlfwXLyB8RwIETB6SbA_h-E/edit)
 
+# Step 5
 
-
-### 4. Assign to Proofreader
+## Assign to Proofreader
 
 For your reference, content production generally follows this order:
 
@@ -96,15 +96,13 @@ For your reference, content production generally follows this order:
 5. Quality Control
 6. Program Manager
 
-### 5. Make Edits
+### 5. Make Edits as needed
 
-* The Program Manager, Quality Controller, or Editor may reassign content back to your for edits. They will provide details about what's needed.
+1. The Program Manager, Quality Controller, or Editor may reassign content back to your for edits. They will provide details about what's needed.
 
-* Please make any necessary changes [directly in the program](https://github.com/joey-evpco/freelancer-guide/wiki/Using-the-Content-Management-System-(CMS))
+2. Please make any necessary changes directly in the CMS
 
-* If copy was edited, reassign to Proofreader.
-
-* We highly recommend using [Grammarly](https://github.com/joey-evpco/freelancer-guide/wiki/Grammarly) when editing in the CMS
+3. Always assign to Proofreader if you make copy changes.
 
 
 
