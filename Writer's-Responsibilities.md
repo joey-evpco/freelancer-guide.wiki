@@ -28,6 +28,8 @@ Please follow the steps below when starting a new assignment:
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/S360%20create%20article.png)
 
 * Add a working title, generate the URL, add all [necessary metadata](https://github.com/joey-evpco/freelancer-guide/wiki/Article-Metadata).
+
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/S360%20edit%20mode%20on.png)
  
 * Save the article as a draft.
 
