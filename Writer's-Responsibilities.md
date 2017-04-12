@@ -1,6 +1,8 @@
 Please follow the steps below when starting a new assignment:
 
-### 1. Create a Basecamp to-do for each content item.
+# 1. Basecamp
+
+## Create to-dos for each content item
 
 ![Content To-do List](https://github.com/joey-evpco/freelancer-guide/blob/master/Content%20To-Dos.png)
 
@@ -13,7 +15,9 @@ Please follow the steps below when starting a new assignment:
 *See more details about working in Basecamp [here](https://github.com/joey-evpco/freelancer-guide/wiki/Using-Basecamp).*
 
 
-### 2. Create a Google Doc for each content item.
+# 2. Google Docs
+
+## Create a Google Doc for each content item in the clients folder
 
 * Create the Google doc in the client's "Content" folder on Google Drive 
 
@@ -21,15 +25,17 @@ Please follow the steps below when starting a new assignment:
 
 * Attach the Google Doc to the basecamp to-do.
 
-### 3. Create new content in the CMS as a placeholder.
+# 3. CMS
+
+## Create new content in the CMS as a placeholder.
 
 * Create new content in the client's program.
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/S360%20create%20article.png)
 
-* Add a working title, generate the URL, add all [necessary metadata](https://github.com/joey-evpco/freelancer-guide/wiki/Article-Metadata).
+* Add a working title, generate the URL, add all necessary metadata. See details [here](https://github.com/joey-evpco/freelancer-guide/wiki/Article-Metadata).
 
-![](https://github.com/joey-evpco/freelancer-guide/blob/master/S360%20edit%20mode%20on.png)
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/back-end%20article.png)
  
 * Save the article as a draft.
 
