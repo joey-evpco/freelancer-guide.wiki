@@ -1,5 +1,34 @@
 Please follow the steps below when starting a new assignment:
 
+# Content Management System
+
+## Create new content in the CMS as a placeholder.
+
+1. Log into the Master CMS here: https://360suite.evpco.com/360admin/login
+
+2. Search for the client program you're working on.
+
+![Search for Client Programs](https://github.com/joey-evpco/freelancer-guide/blob/master/EL360%20program%20search.png)
+
+3. Log into the client program 
+
+![Log into client program](https://github.com/joey-evpco/freelancer-guide/blob/master/El360%20log%20into%20program.png)
+
+4. Create new content in the client program.
+
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/S360%20create%20article.png)
+
+5. Add a working title, generate the URL, add provide all necessary metadata. See details [here](https://github.com/joey-evpco/freelancer-guide/wiki/Article-Metadata).
+
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/back-end%20article.png)
+
+6. You'll add the url for the basecamp to-do here once that to-do has been created (see below).
+
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/basecamp%20field.png)
+
+&. Cut/paste the url new article (edit mode) into the basecamp to-do (see below).
+
+
 # Basecamp
 
 ## Create to-dos for each content item
@@ -10,7 +39,7 @@ Please follow the steps below when starting a new assignment:
 
 2. **Assign todo:** (To yourself)
 
-3. **Provide key info:** The naming convention for the todo and the first message in the to-do discussion thread should contain key info that everyone involved will refer to throughout the development process.
+3. **Add first comment:** The naming convention for the todo and the first message in the to-do discussion thread should contain key info that everyone involved will refer to throughout the development process.
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/bc_todo_key_info.png)
 
@@ -27,29 +56,6 @@ Please follow the steps below when starting a new assignment:
 
 3. Attach the Google Doc to the basecamp to-do.
 
-# 3. CMS
-
-## Create new content in the CMS as a placeholder.
-
-* Create new content in the client's program.
-
-![](https://github.com/joey-evpco/freelancer-guide/blob/master/S360%20create%20article.png)
-
-* Add a working title, generate the URL, add all necessary metadata. See details [here](https://github.com/joey-evpco/freelancer-guide/wiki/Article-Metadata).
-
-![](https://github.com/joey-evpco/freelancer-guide/blob/master/back-end%20article.png)
- 
-* Save the article as a draft.
-
-* Cut/paste the basecamp to-to url into the articles metadata
-
-![](https://github.com/joey-evpco/freelancer-guide/blob/master/basecamp%20field.png)
-
-* Cut and paste the preview link into the basecamp to-do
-
-**This is what the to-do will look like for an email**
-
-![](https://github.com/joey-evpco/freelancer-guide/blob/master/basecamp%20email%20links.png)
 
 ### 4. Re-assign To-do
 
