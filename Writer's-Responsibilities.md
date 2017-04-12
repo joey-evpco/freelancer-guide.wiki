@@ -8,7 +8,7 @@ Please follow the steps below when starting a new assignment:
 
 * Assign the to-do to yourself.
 
-*See more details about working in Basecamp [here](https://github.com/joey-evpco/freelancer-guide/wiki/Using-Basecamp)*
+*See more details about working in Basecamp [here](https://github.com/joey-evpco/freelancer-guide/wiki/Using-Basecamp).*
 
 ![Content To-do List](https://github.com/joey-evpco/freelancer-guide/blob/master/Content%20To-Dos.png)
 
@@ -20,7 +20,7 @@ Please follow the steps below when starting a new assignment:
 
 * Attach the Google Doc to the basecamp to-do.
 
-### 3. Create placeholder in the CMS for each content item.
+### 3. Create new content in the CMS as a placeholder.
 
 * Create new content in the client's program.
 
@@ -30,7 +30,7 @@ Please follow the steps below when starting a new assignment:
 
 * Cut and paste the preview link into the basecamp to-do
 
-**This is what the todo will look like for an email**
+**This is what the to-do will look like for an email**
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/basecamp%20email%20links.png)
 
