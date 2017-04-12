@@ -1,11 +1,12 @@
-Welcome to the Editorial team at Evolution labs!
+**Welcome to the Editorial team at Evolution labs!**
 
 Please follow the process detailed below for each content item you work on. The general idea behind this process is to tie together the content in the program itself (CMS) with the production line and related discussion (Basecamp) and the manuscript where you will develop the content (Google Docs).
 
 While there are many steps to follow to ensure that everything is properly set-up, this process will eventually become second nature and the administrative overhead should be pretty minimal. However, we're always happy for feedback on this process as we work toward the goal of a smoothly running production line, clear accountability, and minimal administrative overhead.
 
-Thanks!
--Joey
+Thank you!
+**Joey Azoulai**
+*Director of Content*
 
 # Step 1
 
