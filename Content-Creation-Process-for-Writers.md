@@ -1,4 +1,8 @@
-Please follow the steps below when starting a new assignment:
+Please follow the process detailed below for each content item you work on. The general idea behind this process is to tie together the content in the program itself (CMS) with the production line and related discussion (basecamp) and the manuscript where you will develop the content (Google Docs).
+
+While there are many steps to follow to ensure that everything is properly set-up, once this process will eventually become second nature the administrative overhead should be pretty minimal. We're always happy for feedback on this process as we work toward the goal of a smoothly running production line, clear accountability, and minimal adminstrative overhead.
+
+# Step 1
 
 ## Create new content in the client's CMS
 
@@ -28,7 +32,17 @@ Please follow the steps below when starting a new assignment:
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/article_edit_url.png)
 
+# Step 3
 
+## Create a Google Doc for each content item in the clients folder
+
+1. Create the Google doc in the client's "Content" folder on Google Drive 
+
+2. Content that goes together (i.e. emails with corresponding articles) can share the same doc so that they can be easily referenced during development. 
+
+3. Attach the Google Doc to the basecamp to-do.
+
+# Step 3
 
 ## Create to-dos in Basecamp for each content item
 
@@ -44,15 +58,7 @@ Please follow the steps below when starting a new assignment:
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/bc_todo_key_info.png)
 
-# Google Docs
 
-## Create a Google Doc for each content item in the clients folder
-
-1. Create the Google doc in the client's "Content" folder on Google Drive 
-
-2. Content that goes together (i.e. emails with corresponding articles) can share the same doc so that they can be easily referenced during development. 
-
-3. Attach the Google Doc to the basecamp to-do.
 
 
 ### 4. Re-assign To-do
