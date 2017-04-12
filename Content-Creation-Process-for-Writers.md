@@ -1,5 +1,3 @@
-Welcome!
-
 Welcome to the Editorial team at Evolution labs!
 
 Please follow the process detailed below for each content item you work on. The general idea behind this process is to tie together the content in the program itself (CMS) with the production line and related discussion (Basecamp) and the manuscript where you will develop the content (Google Docs).
