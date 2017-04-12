@@ -10,10 +10,9 @@ Please follow the steps below when starting a new assignment:
 
 2. **Assign todo:** (To yourself)
 
-3. **Provide key info:** The first message in the basecamp thread will contain key information for developing the content item. This first message can be edited if the information changes. The info you should provide includes:
- * **Attach Google doc**: Each content type should get it's own basecamp todo even if they go together (i.e. emails, articles, etc).
+3. **Provide key info:** The naming convention for the todo and the first message in the to-do discussion thread should contain key info that everyone involved will refer to throughout the development process.
 
-4. 
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/bc_todo_key_info.png)
 
 *See how we set up Basecamp projects [here](https://github.com/joey-evpco/freelancer-guide/wiki/Using-Basecamp).*
 
