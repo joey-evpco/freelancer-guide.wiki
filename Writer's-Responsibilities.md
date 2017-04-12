@@ -25,6 +25,9 @@ Please follow the steps below when starting a new assignment:
 
 * Create new content in the client's program.
 
+
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/S360%20crea
+
 * Add a working title, generate the URL, add all [necessary metadata](https://github.com/joey-evpco/freelancer-guide/wiki/Article-Metadata).
  
 * Save the article as a draft.
