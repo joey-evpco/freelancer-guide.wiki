@@ -20,7 +20,7 @@ Please follow the steps below when starting a new assignment:
 
 ### 3. Create placeholder in the CMS for each content item.
 
-* Create a new content in the client's program.
+* Create new content in the client's program.
 
 * Add working title, generate the URL, add all necessary metadata.
  
