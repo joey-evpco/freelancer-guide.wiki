@@ -67,18 +67,34 @@ Joey Azoulai, Content Director
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/assign-to-do.png)
 
-3. Add the first comment to the to-do discussion thread, which should contain the key info that everyone involved will refer to throughout the development process.
+3. Add the first comment to the to-do discussion thread, which should contain the key info that everyone involved will refer to throughout the development process (you can edit this message later if needed).
 
-![](https://github.com/joey-evpco/freelancer-guide/blob/master/bc_todo_key_info.png)
+![](https://github.com/joey-evpco/freelancer-guide/blob/master/basemcamp_to-do-first%20message.png)
+
+Step 4
+
+# Develop Content
+
+Refer to these templates for guidelines:
+
+* [Article Template](https://docs.google.com/document/d/1HfyZOk2SsVKElXycMCUBg4fk3T_NPEujaGnCGpr0FlI/edit)
+* [Test Template](https://docs.google.com/document/d/1BXKvZRtV1_mPrR84sAdPzU0zIthAz6ASrmeQ7oqvMzo/edit)
+* [Interactive Template (coming soon)]() 
+* [Video Template](https://docs.google.com/document/d/1z6_YzCY6k8V95Zhb_-BfnK-PFngpSf1w11KTM_e79Dc/edit)
+* [Messages Template](https://docs.google.com/document/d/1WbOgvW2-LsnvFExJ5c2JwlfwXLyB8RwIETB6SbA_h-E/edit)
 
 
 
+### 4. Assign to Proofreader
 
-### 4. Re-assign To-do
+For your reference, content production generally follows this order:
 
-* If images are needed, assign to Photo Editor.
-
-* If not, assign to Proofreader.
+1. Writer
+2. Proofreader
+3. Photo Editor
+4. Content Loader OR Email Manager (depending on content type)
+5. Quality Control
+6. Program Manager
 
 ### 5. Make Edits
 
