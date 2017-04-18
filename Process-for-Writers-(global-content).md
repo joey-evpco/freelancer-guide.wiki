@@ -13,19 +13,11 @@ Joey Azoulai, Content Director
 
 1. Log into the Master CMS here: https://360suite.evpco.com/360admin/login
 
-2. Search for the client program you're working on.
-
-![Search for Client Programs](https://github.com/joey-evpco/freelancer-guide/blob/master/EL360%20program%20search.png)
-
-3. Log into the client program 
-
-![Log into client program](https://github.com/joey-evpco/freelancer-guide/blob/master/El360%20log%20into%20program.png)
-
-4. Create new content in the client program.
+2. Create new content in the client program.
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/S360%20create%20article.png)
 
-5. Add a working title, generate the URL, add provide all [necessary metadata](https://github.com/joey-evpco/freelancer-guide/wiki/Article-Metadata).
+5. Add a working title, generate the URL, provide all [necessary metadata]().
 
 ![](https://github.com/joey-evpco/freelancer-guide/blob/master/back-end%20article.png)
 
@@ -39,7 +31,7 @@ Joey Azoulai, Content Director
 
 # Step 2
 
-## Create a Google Doc in the client's folder
+## Create a Google Doc
 
 1. Create a new Google doc in the client's "content" folder on GDrive folder. (folder structure may vary slightly for each client)
 
@@ -77,8 +69,8 @@ Joey Azoulai, Content Director
 
 Refer to these templates for guidelines:
 
-* [Article Guidelines](https://github.com/joey-evpco/freelancer-guide/wiki/Article-Guidelines)
-* [Email Guidelines](https://github.com/joey-evpco/freelancer-guide/wiki/Email-Guidelines)
+* [Article Guidelines]()
+* [Email Guidelines]()
 
 # Step 5
 
@@ -88,15 +80,15 @@ For your reference, content production generally follows this order:
 
 1. Writer
 2. Proofreader
-3. Photo Editor
-4. Content Loader OR Email Manager (depending on content type)
+3. Photo Editor OR illustrator
+4. Content Loader OR Email Manager
 5. Quality Control
 6. Program Manager
 7. Content Director
 
 ### 5. Make Edits as needed
 
-1. The Program Manager, Quality Controller, or Editor may reassign content back to your for edits. They will provide details about what's needed.
+1. The Quality Controller or Content Director (Joey) may reassign content back to your for edits. They will provide details about what's needed.
 
 2. Once the content has been loaded, please make any necessary changes directly in the CMS
 
